@@ -124,6 +124,7 @@ internal open class AsyncApiAnnotationAutoConfiguration {
     ) = packageFromContext(context)?.let {
         AnnotationProvider(
             applicationPackage = it,
+            classLoader = context.classLoader,
             scanner = scanner,
             messageProcessor = messageProcessor,
             schemaProcessor = schemaProcessor,
