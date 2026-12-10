@@ -9,20 +9,26 @@ interface AnnotationScanner {
 
 class DefaultAnnotationScanner : AnnotationScanner {
     override fun scan(classLoader: ClassLoader?, scanPackage: String?, annotation: KClass<out Annotation>): List<KClass<*>> {
-        val packageClasses = ClassGraph()
-            .enableAllInfo()
+        val loader = classLoader ?: Thread.currentThread().contextClassLoader
+
+        return ClassGraph()
+            .enableClassInfo()
+            .enableAnnotationInfo()
+            .enableClasspath()
+            .enableNonSystemModules()
             .apply {
                 if (classLoader != null) {
-                    addClassLoader(classLoader)
+                    enableClassLoaders(classLoader)
                 }
                 if (scanPackage != null) {
                     acceptPackages(scanPackage)
                 }
             }
             .scan()
-
-        return packageClasses.getClassesWithAnnotation(annotation.java).standardClasses.map {
-            it.loadClass().kotlin
-        }
+            .use { scanResult ->
+                scanResult.getClassesWithAnnotation(annotation.java).standardClasses.map {
+                    Class.forName(it.name, false, loader).kotlin
+                }
+            }
     }
 }
