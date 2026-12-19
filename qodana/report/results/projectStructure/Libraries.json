@@ -1,9 +1,9 @@
 {
   "libraries": [
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-stdlib:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-stdlib:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-stdlib/2.3.21/kotlin-stdlib-2.3.21.jar!/"
       ],
       "properties": {}
     },
@@ -15,16 +15,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-test-junit:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-test-junit:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test-junit/2.2.21/kotlin-test-junit-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test-junit/2.3.21/kotlin-test-junit-2.3.21.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-test:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-test:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test/2.2.21/kotlin-test-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test/2.3.21/kotlin-test-2.3.21.jar!/"
       ],
       "properties": {}
     },
@@ -43,23 +43,23 @@
       "properties": {}
     },
     {
-      "name": "Maven: io.mockk:mockk-jvm:1.14.11",
+      "name": "Maven: io.mockk:mockk-jvm:1.14.13",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-jvm/1.14.11/mockk-jvm-1.14.11.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-jvm/1.14.13/mockk-jvm-1.14.13.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.mockk:mockk-dsl-jvm:1.14.11",
+      "name": "Maven: io.mockk:mockk-dsl-jvm:1.14.13",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-dsl-jvm/1.14.11/mockk-dsl-jvm-1.14.11.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-dsl-jvm/1.14.13/mockk-dsl-jvm-1.14.13.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.mockk:mockk-agent-jvm:1.14.11",
+      "name": "Maven: io.mockk:mockk-agent-jvm:1.14.13",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-agent-jvm/1.14.11/mockk-agent-jvm-1.14.11.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-agent-jvm/1.14.13/mockk-agent-jvm-1.14.13.jar!/"
       ],
       "properties": {}
     },
@@ -85,16 +85,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: io.mockk:mockk-agent-api-jvm:1.14.11",
+      "name": "Maven: io.mockk:mockk-agent-api-jvm:1.14.13",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-agent-api-jvm/1.14.11/mockk-agent-api-jvm-1.14.11.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-agent-api-jvm/1.14.13/mockk-agent-api-jvm-1.14.13.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.mockk:mockk-core-jvm:1.14.11",
+      "name": "Maven: io.mockk:mockk-core-jvm:1.14.13",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-core-jvm/1.14.11/mockk-core-jvm-1.14.11.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/mockk/mockk-core-jvm/1.14.13/mockk-core-jvm-1.14.13.jar!/"
       ],
       "properties": {}
     },
@@ -120,23 +120,23 @@
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.core:jackson-databind:2.22.3",
+      "name": "Maven: com.fasterxml.jackson.core:jackson-databind:2.23.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-databind/2.22.3/jackson-databind-2.22.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-databind/2.23.1/jackson-databind-2.23.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.core:jackson-annotations:2.22",
+      "name": "Maven: com.fasterxml.jackson.core:jackson-annotations:2.23",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-annotations/2.23/jackson-annotations-2.23.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.core:jackson-core:2.22.3",
+      "name": "Maven: com.fasterxml.jackson.core:jackson-core:2.23.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-core/2.22.3/jackson-core-2.22.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-core/2.23.1/jackson-core-2.23.1.jar!/"
       ],
       "properties": {}
     },
@@ -155,16 +155,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.jupiter:junit-jupiter:6.0.3",
+      "name": "Maven: org.junit.jupiter:junit-jupiter:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter/6.1.3/junit-jupiter-6.1.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.jupiter:junit-jupiter-api:6.0.3",
+      "name": "Maven: org.junit.jupiter:junit-jupiter-api:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-api/6.1.3/junit-jupiter-api-6.1.3.jar!/"
       ],
       "properties": {}
     },
@@ -176,9 +176,9 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.platform:junit-platform-commons:6.0.3",
+      "name": "Maven: org.junit.platform:junit-platform-commons:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-commons/6.1.3/junit-platform-commons-6.1.3.jar!/"
       ],
       "properties": {}
     },
@@ -197,51 +197,380 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.jupiter:junit-jupiter-params:6.0.3",
+      "name": "Maven: org.junit.jupiter:junit-jupiter-params:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-params/6.1.3/junit-jupiter-params-6.1.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.jupiter:junit-jupiter-engine:6.0.3",
+      "name": "Maven: org.junit.jupiter:junit-jupiter-engine:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-engine/6.1.3/junit-jupiter-engine-6.1.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.junit.platform:junit-platform-engine:6.0.3",
+      "name": "Maven: org.junit.platform:junit-platform-engine:6.1.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-engine/6.1.3/junit-platform-engine-6.1.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-common:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-common:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-common/2.2.21/kotlin-scripting-common-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-common/2.3.21/kotlin-scripting-common-2.3.21.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-jvm:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-jvm:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-jvm/2.2.21/kotlin-scripting-jvm-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.21/kotlin-scripting-jvm-2.3.21.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-script-runtime:2.2.21",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-script-runtime:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-script-runtime/2.2.21/kotlin-script-runtime-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-script-runtime/2.3.21/kotlin-script-runtime-2.3.21.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.module:jackson-module-kotlin:2.22.3",
+      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-jvm-host:2.3.21",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/module/jackson-module-kotlin/2.22.3/jackson-module-kotlin-2.22.3.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-jvm-host/2.3.21/kotlin-scripting-jvm-host-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-compiler-embeddable:2.3.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.3.21/kotlin-compiler-embeddable-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-daemon-embeddable:2.3.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.3.21/kotlin-daemon-embeddable-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable:2.3.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.21/kotlin-scripting-compiler-embeddable-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable:2.3.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.21/kotlin-scripting-compiler-impl-embeddable-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: javax.inject:javax.inject:1",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/javax/inject/javax.inject/1/javax.inject-1.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-plugin-api:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-plugin-api/3.10.3/maven-plugin-api-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-model:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-model/3.10.3/maven-model-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-artifact:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-artifact/3.10.3/maven-artifact-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.eclipse.sisu:org.eclipse.sisu.plexus:1.1.2",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/eclipse/sisu/org.eclipse.sisu.plexus/1.1.2/org.eclipse.sisu.plexus-1.1.2.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-utils:3.7.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-utils/3.7.0/plexus-utils-3.7.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-classworlds:2.12.2",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-classworlds/2.12.2/plexus-classworlds-2.12.2.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.plugin-tools:maven-plugin-annotations:3.16.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/plugin-tools/maven-plugin-annotations/3.16.0/maven-plugin-annotations-3.16.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-core:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-core/3.10.3/maven-core-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-settings:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-settings/3.10.3/maven-settings-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-settings-builder:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-settings-builder/3.10.3/maven-settings-builder-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-sec-dispatcher:2.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-sec-dispatcher/2.0/plexus-sec-dispatcher-2.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-cipher:2.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-cipher/2.0/plexus-cipher-2.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-builder-support:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-builder-support/3.10.3/maven-builder-support-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-repository-metadata:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-repository-metadata/3.10.3/maven-repository-metadata-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-model-builder:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-model-builder/3.10.3/maven-model-builder-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven:maven-resolver-provider:3.10.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-resolver-provider/3.10.3/maven-resolver-provider-3.10.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-connector-basic:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-connector-basic/2.0.27/maven-resolver-connector-basic-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-transport-file:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-transport-file/2.0.27/maven-resolver-transport-file-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-transport-apache:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-transport-apache/2.0.27/maven-resolver-transport-apache-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.httpcomponents:httpclient:4.5.14",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.httpcomponents:httpcore:4.4.16",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: commons-codec:commons-codec:1.23.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/commons-codec/commons-codec/1.23.0/commons-codec-1.23.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: commons-logging:commons-logging:1.4.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-impl:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-impl/2.0.27/maven-resolver-impl-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-named-locks:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-named-locks/2.0.27/maven-resolver-named-locks-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-api:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-api/2.0.27/maven-resolver-api-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-spi:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-spi/2.0.27/maven-resolver-spi-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.google.code.gson:gson:2.15.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.google.errorprone:error_prone_annotations:2.50.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.maven.resolver:maven-resolver-util:2.0.27",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-util/2.0.27/maven-resolver-util-2.0.27.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.eclipse.sisu:org.eclipse.sisu.inject:1.1.2",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/eclipse/sisu/org.eclipse.sisu.inject/1.1.2/org.eclipse.sisu.inject-1.1.2.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.ow2.asm:asm:9.11.1",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.google.inject:guice:classes:5.1.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/google/inject/guice/5.1.0/guice-5.1.0-classes.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: aopalliance:aopalliance:1.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/aopalliance/aopalliance/1.0/aopalliance-1.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.google.guava:guava:33.8.0-jre",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jspecify:jspecify:1.0.1",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.google.guava:failureaccess:1.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-interpolation:1.30.1",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-interpolation/1.30.1/plexus-interpolation-1.30.1.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.codehaus.plexus:plexus-component-annotations:2.2.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-component-annotations/2.2.0/plexus-component-annotations-2.2.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.slf4j:slf4j-api:2.0.20",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.fasterxml.jackson.module:jackson-module-kotlin:2.23.1",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/module/jackson-module-kotlin/2.23.1/jackson-module-kotlin-2.23.1.jar!/"
       ],
       "properties": {}
     },
@@ -253,16 +582,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: io.swagger.core.v3:swagger-core-jakarta:2.2.55",
+      "name": "Maven: io.swagger.core.v3:swagger-core-jakarta:2.2.56",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-core-jakarta/2.2.55/swagger-core-jakarta-2.2.55.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-core-jakarta/2.2.56/swagger-core-jakarta-2.2.56.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.apache.commons:commons-lang3:3.20.0",
+      "name": "Maven: org.apache.commons:commons-lang3:3.22.0",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/apache/commons/commons-lang3/3.22.0/commons-lang3-3.22.0.jar!/"
       ],
       "properties": {}
     },
@@ -274,16 +603,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: io.swagger.core.v3:swagger-annotations-jakarta:2.2.55",
+      "name": "Maven: io.swagger.core.v3:swagger-annotations-jakarta:2.2.56",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-annotations-jakarta/2.2.55/swagger-annotations-jakarta-2.2.55.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-annotations-jakarta/2.2.56/swagger-annotations-jakarta-2.2.56.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.swagger.core.v3:swagger-models-jakarta:2.2.55",
+      "name": "Maven: io.swagger.core.v3:swagger-models-jakarta:2.2.56",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-models-jakarta/2.2.55/swagger-models-jakarta-2.2.55.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/swagger/core/v3/swagger-models-jakarta/2.2.56/swagger-models-jakarta-2.2.56.jar!/"
       ],
       "properties": {}
     },
@@ -316,65 +645,44 @@
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.22.1",
+      "name": "Maven: com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.22.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.22.1/jackson-dataformat-yaml-2.22.1.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.22.3/jackson-dataformat-yaml-2.22.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.22.1",
+      "name": "Maven: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.22.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.22.1/jackson-datatype-jsr310-2.22.1.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.22.3/jackson-datatype-jsr310-2.22.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.github.classgraph:classgraph:4.8.195",
+      "name": "Maven: io.github.classgraph:classgraph:5.0.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/github/classgraph/classgraph/4.8.195/classgraph-4.8.195.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/github/classgraph/classgraph/5.0.3/classgraph-5.0.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-jvm-host:2.2.21",
+      "name": "Maven: io.github.classgraph:classgraph-classpath:5.0.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-jvm-host/2.2.21/kotlin-scripting-jvm-host-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/github/classgraph/classgraph-classpath/5.0.3/classgraph-classpath-5.0.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-compiler-embeddable:2.2.21",
+      "name": "Maven: io.github.classgraph:classgraph-vfs:5.0.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.2.21/kotlin-compiler-embeddable-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/github/classgraph/classgraph-vfs/5.0.3/classgraph-vfs-5.0.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-daemon-embeddable:2.2.21",
+      "name": "Maven: io.github.classgraph:classgraph-base:5.0.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.2.21/kotlin-daemon-embeddable-2.2.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable:2.2.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.2.21/kotlin-scripting-compiler-embeddable-2.2.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable:2.2.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.2.21/kotlin-scripting-compiler-impl-embeddable-2.2.21.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/github/classgraph/classgraph-base/5.0.3/classgraph-base-5.0.3.jar!/"
       ],
       "properties": {}
     },
@@ -393,23 +701,499 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-web:7.0.9",
+      "name": "Maven: io.ktor:ktor-server-core-jvm:3.6.3",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-web/7.0.9/spring-web-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-core-jvm/3.6.3/ktor-server-core-jvm-3.6.3.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-beans:7.0.9",
+      "name": "Maven: com.typesafe:config:1.4.10",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-beans/7.0.9/spring-beans-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/com/typesafe/config/1.4.10/config-1.4.10.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-core:7.0.9",
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-core/7.0.9/spring-core-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.11.0/kotlinx-coroutines-core-jvm-1.11.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-utils-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-utils-jvm/3.6.3/ktor-utils-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-io-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-io-jvm/3.6.3/ktor-io-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.9.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-core-jvm/0.9.3/kotlinx-io-core-jvm-0.9.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.9.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-bytestring-jvm/0.9.3/kotlinx-io-bytestring-jvm-0.9.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.11.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-http-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-jvm/3.6.3/ktor-http-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-serialization-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-serialization-jvm/3.6.3/ktor-serialization-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-events-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-events-jvm/3.6.3/ktor-events-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-http-cio-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-cio-jvm/3.6.3/ktor-http-cio-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-network-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-jvm/3.6.3/ktor-network-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-websockets-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websockets-jvm/3.6.3/ktor-websockets-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-reflect:2.3.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-reflect/2.3.21/kotlin-reflect-2.3.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-server-test-host-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-test-host-jvm/3.6.3/ktor-server-test-host-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-network-tls-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-jvm/3.6.3/ktor-network-tls-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-client-apache5-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-apache5-jvm/3.6.3/ktor-client-apache5-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.httpcomponents.client5:httpclient5:5.6.6",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/client5/httpclient5/5.6.6/httpclient5-5.6.6.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.httpcomponents.core5:httpcore5:5.4.4",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/core5/httpcore5/5.4.4/httpcore5-5.4.4.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.apache.httpcomponents.core5:httpcore5-h2:5.4.4",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/core5/httpcore5-h2/5.4.4/httpcore5-h2-5.4.4.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-network-tls-certificates-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-certificates-jvm/3.6.3/ktor-network-tls-certificates-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-server-call-logging-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-call-logging-jvm/3.6.3/ktor-server-call-logging-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.fusesource.jansi:jansi:2.4.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/fusesource/jansi/jansi/2.4.3/jansi-2.4.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-slf4j:1.11.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-slf4j/1.11.0/kotlinx-coroutines-slf4j-1.11.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-server-websockets-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-websockets-jvm/3.6.3/ktor-server-websockets-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-websocket-serialization-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websocket-serialization-jvm/3.6.3/ktor-websocket-serialization-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-client-cio-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-cio-jvm/3.6.3/ktor-client-cio-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-client-core-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-core-jvm/3.6.3/ktor-client-core-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-sse-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-sse-jvm/3.6.3/ktor-sse-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-test-dispatcher-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-test-dispatcher-jvm/3.6.3/ktor-test-dispatcher-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.11.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-test-jvm/1.11.0/kotlinx-coroutines-test-jvm-1.11.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-debug:1.11.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-debug/1.11.0/kotlinx-coroutines-debug-1.11.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: net.java.dev.jna:jna:5.9.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna/5.9.0/jna-5.9.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: net.java.dev.jna:jna-platform:5.9.0",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna-platform/5.9.0/jna-platform-5.9.0.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: net.bytebuddy:byte-buddy-agent:1.17.6",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy-agent/1.17.6/byte-buddy-agent-1.17.6.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.ktor:ktor-server-netty-jvm:3.6.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-netty-jvm/3.6.3/ktor-server-netty-jvm-3.6.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec/4.2.22.Final/netty-codec-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-common:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-common/4.2.22.Final/netty-common-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-buffer:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-buffer/4.2.22.Final/netty-buffer-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport/4.2.22.Final/netty-transport-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-resolver:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-resolver/4.2.22.Final/netty-resolver-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-base:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-base/4.2.22.Final/netty-codec-base-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-compression:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-compression/4.2.22.Final/netty-codec-compression-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-protobuf:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-protobuf/4.2.22.Final/netty-codec-protobuf-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-marshalling:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-marshalling/4.2.22.Final/netty-codec-marshalling-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-http2:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-http2/4.2.22.Final/netty-codec-http2-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-handler:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-handler/4.2.22.Final/netty-handler-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-http:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-http/4.2.22.Final/netty-codec-http-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-http3:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-http3/4.2.22.Final/netty-codec-http3-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-classes-quic:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-classes-quic/4.2.22.Final/netty-codec-classes-quic-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-native-quic:linux-x86_64:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-native-quic/4.2.22.Final/netty-codec-native-quic-4.2.22.Final-linux-x86_64.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-native-quic:linux-aarch_64:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-native-quic/4.2.22.Final/netty-codec-native-quic-4.2.22.Final-linux-aarch_64.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-native-quic:osx-x86_64:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-native-quic/4.2.22.Final/netty-codec-native-quic-4.2.22.Final-osx-x86_64.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-native-quic:osx-aarch_64:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-native-quic/4.2.22.Final/netty-codec-native-quic-4.2.22.Final-osx-aarch_64.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-codec-native-quic:windows-x86_64:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-native-quic/4.2.22.Final/netty-codec-native-quic-4.2.22.Final-windows-x86_64.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.eclipse.jetty.alpn:alpn-api:1.1.3.v20160715",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/eclipse/jetty/alpn/alpn-api/1.1.3.v20160715/alpn-api-1.1.3.v20160715.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport-native-kqueue:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-kqueue/4.2.22.Final/netty-transport-native-kqueue-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport-native-unix-common:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-unix-common/4.2.22.Final/netty-transport-native-unix-common-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport-classes-kqueue:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-classes-kqueue/4.2.22.Final/netty-transport-classes-kqueue-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport-native-epoll:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-epoll/4.2.22.Final/netty-transport-native-epoll-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: io.netty:netty-transport-classes-epoll:4.2.22.Final",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-classes-epoll/4.2.22.Final/netty-transport-classes-epoll-4.2.22.Final.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: ch.qos.logback:logback-classic:1.6.10",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/ch/qos/logback/logback-classic/1.6.10/logback-classic-1.6.10.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: ch.qos.logback:logback-core:1.6.10",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/ch/qos/logback/logback-core/1.6.10/logback-core-1.6.10.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: net.bytebuddy:byte-buddy:1.17.6",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-test-junit:2.2.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test-junit/2.2.21/kotlin-test-junit-2.2.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-test:2.2.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test/2.2.21/kotlin-test-2.2.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.jetbrains.kotlin:kotlin-stdlib:2.2.21",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-web:7.0.10",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-web/7.0.10/spring-web-7.0.10.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-beans:7.0.10",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-beans/7.0.10/spring-beans-7.0.10.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-core:7.0.10",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-core/7.0.10/spring-core-7.0.10.jar!/"
       ],
       "properties": {}
     },
@@ -421,65 +1205,65 @@
       "properties": {}
     },
     {
-      "name": "Maven: io.micrometer:micrometer-observation:1.16.7",
+      "name": "Maven: io.micrometer:micrometer-observation:1.16.8",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/micrometer/micrometer-observation/1.16.7/micrometer-observation-1.16.7.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/micrometer/micrometer-observation/1.16.8/micrometer-observation-1.16.8.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: io.micrometer:micrometer-commons:1.16.7",
+      "name": "Maven: io.micrometer:micrometer-commons:1.16.8",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/micrometer/micrometer-commons/1.16.7/micrometer-commons-1.16.7.jar!/"
+        "jar://$MAVEN_REPOSITORY$/io/micrometer/micrometer-commons/1.16.8/micrometer-commons-1.16.8.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-context:7.0.9",
+      "name": "Maven: org.springframework:spring-context:7.0.10",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-context/7.0.9/spring-context-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-context/7.0.10/spring-context-7.0.10.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-aop:7.0.9",
+      "name": "Maven: org.springframework:spring-aop:7.0.10",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-aop/7.0.9/spring-aop-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-aop/7.0.10/spring-aop-7.0.10.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-expression:7.0.9",
+      "name": "Maven: org.springframework:spring-expression:7.0.10",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-expression/7.0.9/spring-expression-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-expression/7.0.10/spring-expression-7.0.10.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-autoconfigure:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-autoconfigure:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-autoconfigure/4.1.0/spring-boot-autoconfigure-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-autoconfigure/4.1.1/spring-boot-autoconfigure-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot/4.1.0/spring-boot-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot/4.1.1/spring-boot-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-test:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-starter-test:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-test/4.1.0/spring-boot-starter-test-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-test/4.1.1/spring-boot-starter-test-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-starter:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-starter:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter/4.1.0/spring-boot-starter-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter/4.1.1/spring-boot-starter-4.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -491,16 +1275,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-test:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-test:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test/4.1.0/spring-boot-test-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test/4.1.1/spring-boot-test-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-test-autoconfigure:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-test-autoconfigure:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test-autoconfigure/4.1.0/spring-boot-test-autoconfigure-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test-autoconfigure/4.1.1/spring-boot-test-autoconfigure-4.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -589,9 +1373,9 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-test:7.0.8",
+      "name": "Maven: org.springframework:spring-test:7.0.9",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-test/7.0.8/spring-test-7.0.8.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-test/7.0.9/spring-test-7.0.9.jar!/"
       ],
       "properties": {}
     },
@@ -603,163 +1387,44 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-webmvc-test:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-webmvc-test:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-webmvc-test/4.1.0/spring-boot-webmvc-test-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-webmvc-test/4.1.1/spring-boot-webmvc-test-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-webmvc:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-webmvc:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-webmvc/4.1.0/spring-boot-webmvc-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-webmvc/4.1.1/spring-boot-webmvc-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-servlet:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-servlet:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-servlet/4.1.0/spring-boot-servlet-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-servlet/4.1.1/spring-boot-servlet-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework:spring-webmvc:7.0.8",
+      "name": "Maven: org.springframework:spring-webmvc:7.0.9",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-webmvc/7.0.8/spring-webmvc-7.0.8.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-webmvc/7.0.9/spring-webmvc-7.0.9.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-http-converter:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-http-converter:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-http-converter/4.1.0/spring-boot-http-converter-4.1.0.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-http-converter/4.1.1/spring-boot-http-converter-4.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-web-server:4.1.0",
+      "name": "Maven: org.springframework.boot:spring-boot-web-server:4.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-web-server/4.1.0/spring-boot-web-server-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-web:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-web/4.1.0/spring-boot-starter-web-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-jackson:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-jackson/4.1.0/spring-boot-starter-jackson-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-jackson:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-jackson/4.1.0/spring-boot-jackson-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: tools.jackson.core:jackson-databind:3.1.4",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/tools/jackson/core/jackson-databind/3.1.4/jackson-databind-3.1.4.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: tools.jackson.core:jackson-core:3.1.4",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/tools/jackson/core/jackson-core/3.1.4/jackson-core-3.1.4.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-tomcat:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-tomcat/4.1.0/spring-boot-starter-tomcat-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-tomcat-runtime:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.1.0/spring-boot-starter-tomcat-runtime-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.tomcat.embed:tomcat-embed-core:11.0.22",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/tomcat/embed/tomcat-embed-core/11.0.22/tomcat-embed-core-11.0.22.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.tomcat.embed:tomcat-embed-el:11.0.22",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/tomcat/embed/tomcat-embed-el/11.0.22/tomcat-embed-el-11.0.22.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.tomcat.embed:tomcat-embed-websocket:11.0.22",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.22/tomcat-embed-websocket-11.0.22.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-tomcat:4.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-tomcat/4.1.0/spring-boot-tomcat-4.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-common:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-common/2.3.21/kotlin-scripting-common-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-scripting-jvm:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.21/kotlin-scripting-jvm-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-script-runtime:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-script-runtime/2.3.21/kotlin-script-runtime-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: jakarta.validation:jakarta.validation-api:3.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.21.5",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.5/jackson-dataformat-yaml-2.21.5.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.5",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.5/jackson-datatype-jsr310-2.21.5.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-web-server/4.1.1/spring-boot-web-server-4.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -813,13 +1478,6 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-web-server:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-web-server/4.1.1/spring-boot-web-server-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
       "name": "Maven: org.apache.tomcat.embed:tomcat-embed-core:11.0.24",
       "roots": [
         "jar://$MAVEN_REPOSITORY$/org/apache/tomcat/embed/tomcat-embed-core/11.0.24/tomcat-embed-core-11.0.24.jar!/"
@@ -848,16 +1506,51 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-http-converter:4.1.1",
+      "name": "Maven: org.apache.commons:commons-lang3:3.20.0",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-http-converter/4.1.1/spring-boot-http-converter-4.1.1.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot:4.1.1",
+      "name": "Maven: jakarta.validation:jakarta.validation-api:3.1.1",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot/4.1.1/spring-boot-4.1.1.jar!/"
+        "jar://$MAVEN_REPOSITORY$/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.21.5",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.5/jackson-dataformat-yaml-2.21.5.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.5",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.5/jackson-datatype-jsr310-2.21.5.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-context:7.0.9",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-context/7.0.9/spring-context-7.0.9.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-web:7.0.9",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-web/7.0.9/spring-web-7.0.9.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.springframework:spring-beans:7.0.9",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-beans/7.0.9/spring-beans-7.0.9.jar!/"
       ],
       "properties": {}
     },
@@ -876,23 +1569,16 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-webmvc:4.1.1",
+      "name": "Maven: org.springframework:spring-aop:7.0.9",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-webmvc/4.1.1/spring-boot-webmvc-4.1.1.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-aop/7.0.9/spring-aop-7.0.9.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-servlet:4.1.1",
+      "name": "Maven: org.springframework:spring-expression:7.0.9",
       "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-servlet/4.1.1/spring-boot-servlet-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework:spring-webmvc:7.0.9",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-webmvc/7.0.9/spring-webmvc-7.0.9.jar!/"
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-expression/7.0.9/spring-expression-7.0.9.jar!/"
       ],
       "properties": {}
     },
@@ -907,34 +1593,6 @@
       "name": "Maven: com.fasterxml.jackson.core:jackson-annotations:2.21",
       "roots": [
         "jar://$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-reflect:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-reflect/2.3.21/kotlin-reflect-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-stdlib:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-stdlib/2.3.21/kotlin-stdlib-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter-test:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter-test/4.1.1/spring-boot-starter-test-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-starter:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-starter/4.1.1/spring-boot-starter-4.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -981,30 +1639,51 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.springframework.boot:spring-boot-autoconfigure:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-autoconfigure/4.1.1/spring-boot-autoconfigure-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-test:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test/4.1.1/spring-boot-test-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework.boot:spring-boot-test-autoconfigure:4.1.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-test-autoconfigure/4.1.1/spring-boot-test-autoconfigure-4.1.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
       "name": "Maven: net.bytebuddy:byte-buddy:1.18.11",
       "roots": [
         "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy/1.18.11/byte-buddy-1.18.11.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.jupiter:junit-jupiter:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.jupiter:junit-jupiter-api:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.platform:junit-platform-commons:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.jupiter:junit-jupiter-params:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.jupiter:junit-jupiter-engine:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar!/"
+      ],
+      "properties": {}
+    },
+    {
+      "name": "Maven: org.junit.platform:junit-platform-engine:6.0.3",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar!/"
       ],
       "properties": {}
     },
@@ -1016,6 +1695,13 @@
       "properties": {}
     },
     {
+      "name": "Maven: org.springframework:spring-core:7.0.9",
+      "roots": [
+        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-core/7.0.9/spring-core-7.0.9.jar!/"
+      ],
+      "properties": {}
+    },
+    {
       "name": "Maven: commons-logging:commons-logging:1.3.6",
       "roots": [
         "jar://$MAVEN_REPOSITORY$/commons-logging/commons-logging/1.3.6/commons-logging-1.3.6.jar!/"
@@ -1023,933 +1709,9 @@
       "properties": {}
     },
     {
-      "name": "Maven: org.jspecify:jspecify:1.0.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.springframework:spring-test:7.0.9",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/springframework/spring-test/7.0.9/spring-test-7.0.9.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-test:2.3.21",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-test/2.3.21/kotlin-test-2.3.21.jar!/"
-      ],
-      "properties": {}
-    },
-    {
       "name": "Maven: org.hamcrest:hamcrest-core:3.0",
       "roots": [
         "jar://$MAVEN_REPOSITORY$/org/hamcrest/hamcrest-core/3.0/hamcrest-core-3.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: javax.inject:javax.inject:1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/javax/inject/javax.inject/1/javax.inject-1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-plugin-api:3.9.16",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-plugin-api/3.9.16/maven-plugin-api-3.9.16.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-model:3.9.16",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-model/3.9.16/maven-model-3.9.16.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-artifact:3.9.16",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-artifact/3.9.16/maven-artifact-3.9.16.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.eclipse.sisu:org.eclipse.sisu.plexus:1.0.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/eclipse/sisu/org.eclipse.sisu.plexus/1.0.0/org.eclipse.sisu.plexus-1.0.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-utils:3.6.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-utils/3.6.1/plexus-utils-3.6.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-classworlds:2.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-classworlds/2.11.0/plexus-classworlds-2.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.plugin-tools:maven-plugin-annotations:3.16.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/plugin-tools/maven-plugin-annotations/3.16.0/maven-plugin-annotations-3.16.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-core:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-core/3.10.0/maven-core-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-settings:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-settings/3.10.0/maven-settings-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-settings-builder:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-settings-builder/3.10.0/maven-settings-builder-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-sec-dispatcher:2.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-sec-dispatcher/2.0/plexus-sec-dispatcher-2.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-cipher:2.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-cipher/2.0/plexus-cipher-2.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-builder-support:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-builder-support/3.10.0/maven-builder-support-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-repository-metadata:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-repository-metadata/3.10.0/maven-repository-metadata-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-model-builder:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-model-builder/3.10.0/maven-model-builder-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven:maven-resolver-provider:3.10.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/maven-resolver-provider/3.10.0/maven-resolver-provider-3.10.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-connector-basic:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-connector-basic/2.0.24/maven-resolver-connector-basic-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-transport-file:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-transport-file/2.0.24/maven-resolver-transport-file-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-transport-apache:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-transport-apache/2.0.24/maven-resolver-transport-apache-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.httpcomponents:httpclient:4.5.14",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.httpcomponents:httpcore:4.4.16",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: commons-codec:commons-codec:1.22.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/commons-codec/commons-codec/1.22.1/commons-codec-1.22.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.slf4j:jcl-over-slf4j:2.0.19",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/slf4j/jcl-over-slf4j/2.0.19/jcl-over-slf4j-2.0.19.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-impl:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-impl/2.0.24/maven-resolver-impl-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-named-locks:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-named-locks/2.0.24/maven-resolver-named-locks-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-api:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-api/2.0.24/maven-resolver-api-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-spi:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-spi/2.0.24/maven-resolver-spi-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.google.code.gson:gson:2.14.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.google.errorprone:error_prone_annotations:2.48.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.maven.resolver:maven-resolver-util:2.0.24",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/maven/resolver/maven-resolver-util/2.0.24/maven-resolver-util-2.0.24.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.eclipse.sisu:org.eclipse.sisu.inject:1.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/eclipse/sisu/org.eclipse.sisu.inject/1.1.0/org.eclipse.sisu.inject-1.1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.ow2.asm:asm:9.10.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.google.inject:guice:classes:5.1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/google/inject/guice/5.1.0/guice-5.1.0-classes.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: aopalliance:aopalliance:1.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/aopalliance/aopalliance/1.0/aopalliance-1.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.google.guava:guava:33.7.1-jre",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.google.guava:failureaccess:1.0.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-interpolation:1.30.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-interpolation/1.30.0/plexus-interpolation-1.30.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.codehaus.plexus:plexus-component-annotations:2.2.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/codehaus/plexus/plexus-component-annotations/2.2.0/plexus-component-annotations-2.2.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.slf4j:slf4j-api:2.0.19",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/slf4j/slf4j-api/2.0.19/slf4j-api-2.0.19.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-core-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-core-jvm/3.4.3/ktor-server-core-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.slf4j:slf4j-api:2.0.17",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.typesafe:config:1.4.5",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/typesafe/config/1.4.5/config-1.4.5.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-utils-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-utils-jvm/3.4.3/ktor-utils-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-io-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-io-jvm/3.4.3/ktor-io-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.8.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-core-jvm/0.8.2/kotlinx-io-core-jvm-0.8.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.8.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-bytestring-jvm/0.8.2/kotlinx-io-bytestring-jvm-0.8.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.9.0/kotlinx-serialization-core-jvm-1.9.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-http-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-jvm/3.4.3/ktor-http-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-serialization-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-serialization-jvm/3.4.3/ktor-serialization-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-events-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-events-jvm/3.4.3/ktor-events-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-http-cio-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-cio-jvm/3.4.3/ktor-http-cio-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-jvm/3.4.3/ktor-network-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-websockets-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websockets-jvm/3.4.3/ktor-websockets-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlin:kotlin-reflect:2.3.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlin/kotlin-reflect/2.3.0/kotlin-reflect-2.3.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.fusesource.jansi:jansi:2.4.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/fusesource/jansi/jansi/2.4.2/jansi-2.4.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-test-host-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-test-host-jvm/3.4.3/ktor-server-test-host-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-tls-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-jvm/3.4.3/ktor-network-tls-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-apache5-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-apache5-jvm/3.4.3/ktor-client-apache5-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.httpcomponents.client5:httpclient5:5.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/client5/httpclient5/5.5.1/httpclient5-5.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.httpcomponents.core5:httpcore5:5.3.6",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.apache.httpcomponents.core5:httpcore5-h2:5.3.6",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-tls-certificates-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-certificates-jvm/3.4.3/ktor-network-tls-certificates-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-call-logging-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-call-logging-jvm/3.4.3/ktor-server-call-logging-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-slf4j:1.10.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-slf4j/1.10.2/kotlinx-coroutines-slf4j-1.10.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-websockets-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-websockets-jvm/3.4.3/ktor-server-websockets-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-websocket-serialization-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websocket-serialization-jvm/3.4.3/ktor-websocket-serialization-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-cio-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-cio-jvm/3.4.3/ktor-client-cio-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-core-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-core-jvm/3.4.3/ktor-client-core-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-sse-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-sse-jvm/3.4.3/ktor-sse-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-test-dispatcher-jvm:3.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-test-dispatcher-jvm/3.4.3/ktor-test-dispatcher-jvm-3.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.10.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-test-jvm/1.10.2/kotlinx-coroutines-test-jvm-1.10.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-debug:1.10.2",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-debug/1.10.2/kotlinx-coroutines-debug-1.10.2.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: net.java.dev.jna:jna:5.9.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna/5.9.0/jna-5.9.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: net.java.dev.jna:jna-platform:5.9.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/net/java/dev/jna/jna-platform/5.9.0/jna-platform-5.9.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: net.bytebuddy:byte-buddy-agent:1.10.9",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy-agent/1.10.9/byte-buddy-agent-1.10.9.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-core-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-core-jvm/3.5.1/ktor-server-core-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: com.typesafe:config:1.4.9",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/com/typesafe/config/1.4.9/config-1.4.9.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.11.0/kotlinx-coroutines-core-jvm-1.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-utils-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-utils-jvm/3.5.1/ktor-utils-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-io-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-io-jvm/3.5.1/ktor-io-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.9.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-core-jvm/0.9.0/kotlinx-io-core-jvm-0.9.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.9.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-io-bytestring-jvm/0.9.0/kotlinx-io-bytestring-jvm-0.9.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.11.0/kotlinx-serialization-core-jvm-1.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-http-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-jvm/3.5.1/ktor-http-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-serialization-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-serialization-jvm/3.5.1/ktor-serialization-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-events-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-events-jvm/3.5.1/ktor-events-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-http-cio-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-http-cio-jvm/3.5.1/ktor-http-cio-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-jvm/3.5.1/ktor-network-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-websockets-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websockets-jvm/3.5.1/ktor-websockets-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-netty-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-netty-jvm/3.5.1/ktor-server-netty-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec/4.2.15.Final/netty-codec-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-common:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-common/4.2.15.Final/netty-common-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-buffer:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-buffer/4.2.15.Final/netty-buffer-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport/4.2.15.Final/netty-transport-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-resolver:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-resolver/4.2.15.Final/netty-resolver-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-base:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-base/4.2.15.Final/netty-codec-base-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-compression:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-compression/4.2.15.Final/netty-codec-compression-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-protobuf:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-protobuf/4.2.15.Final/netty-codec-protobuf-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-marshalling:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-marshalling/4.2.15.Final/netty-codec-marshalling-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-http2:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-http2/4.2.15.Final/netty-codec-http2-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-handler:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-handler/4.2.15.Final/netty-handler-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-codec-http:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-codec-http/4.2.15.Final/netty-codec-http-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.eclipse.jetty.alpn:alpn-api:1.1.3.v20160715",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/eclipse/jetty/alpn/alpn-api/1.1.3.v20160715/alpn-api-1.1.3.v20160715.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport-native-kqueue:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-kqueue/4.2.15.Final/netty-transport-native-kqueue-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport-native-unix-common:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-unix-common/4.2.15.Final/netty-transport-native-unix-common-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport-classes-kqueue:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-classes-kqueue/4.2.15.Final/netty-transport-classes-kqueue-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport-native-epoll:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-native-epoll/4.2.15.Final/netty-transport-native-epoll-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.netty:netty-transport-classes-epoll:4.2.15.Final",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/netty/netty-transport-classes-epoll/4.2.15.Final/netty-transport-classes-epoll-4.2.15.Final.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: ch.qos.logback:logback-classic:1.6.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/ch/qos/logback/logback-classic/1.6.3/logback-classic-1.6.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: ch.qos.logback:logback-core:1.6.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/ch/qos/logback/logback-core/1.6.3/logback-core-1.6.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.slf4j:slf4j-api:2.0.20",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-test-host-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-test-host-jvm/3.5.1/ktor-server-test-host-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-tls-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-jvm/3.5.1/ktor-network-tls-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-apache5-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-apache5-jvm/3.5.1/ktor-client-apache5-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-network-tls-certificates-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-network-tls-certificates-jvm/3.5.1/ktor-network-tls-certificates-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-call-logging-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-call-logging-jvm/3.5.1/ktor-server-call-logging-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.fusesource.jansi:jansi:2.4.3",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/fusesource/jansi/jansi/2.4.3/jansi-2.4.3.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-slf4j:1.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-slf4j/1.11.0/kotlinx-coroutines-slf4j-1.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-server-websockets-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-server-websockets-jvm/3.5.1/ktor-server-websockets-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-websocket-serialization-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-websocket-serialization-jvm/3.5.1/ktor-websocket-serialization-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-cio-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-cio-jvm/3.5.1/ktor-client-cio-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-client-core-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-client-core-jvm/3.5.1/ktor-client-core-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-sse-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-sse-jvm/3.5.1/ktor-sse-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: io.ktor:ktor-test-dispatcher-jvm:3.5.1",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/io/ktor/ktor-test-dispatcher-jvm/3.5.1/ktor-test-dispatcher-jvm-3.5.1.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-test-jvm:1.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-test-jvm/1.11.0/kotlinx-coroutines-test-jvm-1.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: org.jetbrains.kotlinx:kotlinx-coroutines-debug:1.11.0",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/org/jetbrains/kotlinx/kotlinx-coroutines-debug/1.11.0/kotlinx-coroutines-debug-1.11.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: net.bytebuddy:byte-buddy:1.17.6",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Maven: net.bytebuddy:byte-buddy-agent:1.17.6",
-      "roots": [
-        "jar://$MAVEN_REPOSITORY$/net/bytebuddy/byte-buddy-agent/1.17.6/byte-buddy-agent-1.17.6.jar!/"
       ],
       "properties": {}
     }

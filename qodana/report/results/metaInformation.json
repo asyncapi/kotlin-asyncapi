@@ -11,11 +11,11 @@
     "vcs": {
       "sarifIdea": {
         "repositoryUri": "https://github.com/asyncapi/kotlin-asyncapi",
-        "revisionId": "e193d6134f101ef4424ce181998c9588244ceef9",
+        "revisionId": "7197a22d671675415f384363c74013a1ca7eda4c",
         "branch": "master"
       }
     },
     "repoUrl": "https://github.com/asyncapi/kotlin-asyncapi"
   },
-  "linterVersion": "262.12091"
+  "linterVersion": "263.8789"
 }
