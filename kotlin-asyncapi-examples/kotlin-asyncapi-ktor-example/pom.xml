@@ -19,8 +19,8 @@
     <properties>
         <java.version>17</java.version>
         <kotlin.version>2.2.21</kotlin.version>
-        <ktor.version>3.5.1</ktor.version>
-        <logback.version>1.6.3</logback.version>
+        <ktor.version>3.6.3</ktor.version>
+        <logback.version>1.6.10</logback.version>
         <slf4j.version>2.0.20</slf4j.version>
         <main.class>com.asyncapi.kotlinasyncapi.example.ktor.ExampleApplicationKt</main.class>
     </properties>
@@ -99,7 +99,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
-                <version>3.6.3</version>
+                <version>3.8.0</version>
                 <executions>
                     <execution>
                         <goals>
