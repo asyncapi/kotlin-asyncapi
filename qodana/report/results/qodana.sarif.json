@@ -60492,7 +60492,7 @@
       },
       "invocations": [
         {
-          "startTimeUtc": "2026-12-19T09:56:56.449624948Z",
+          "startTimeUtc": "2026-12-19T10:04:22.082572466Z",
           "exitCode": 0,
           "executionSuccessful": true
         }
@@ -60501,13 +60501,13 @@
       "versionControlProvenance": [
         {
           "repositoryUri": "https://github.com/asyncapi/kotlin-asyncapi",
-          "revisionId": "3c194c06b582d2936271d8a38a36218a56244970",
+          "revisionId": "8c7e2616feb0cd56a81a8ca668365132c12199b3",
           "branch": "master",
           "properties": {
             "repoUrl": "https://github.com/asyncapi/kotlin-asyncapi",
-            "lastAuthorName": "Lorenz Simon",
+            "lastAuthorName": "Chan",
             "vcsType": "Git",
-            "lastAuthorEmail": "lorenz.simon.mail@gmail.com"
+            "lastAuthorEmail": "bot+chan@asyncapi.io"
           }
         }
       ],
@@ -60579,7 +60579,7 @@
       ],
       "automationDetails": {
         "id": "project/qodana/2026-12-19",
-        "guid": "26796693-ff35-4b6e-98cc-75c11f88e3f4",
+        "guid": "3ed48d68-04d0-49b7-952c-30440a20db00",
         "properties": {
           "jobUrl": "",
           "analysisKind": "regular"
@@ -60598,70 +60598,12 @@
         "qodana.coverage.files.provided": false,
         "qodana.promo.results": [
           {
-            "ruleId": "CanBeVal",
+            "ruleId": "NestedLambdaShadowedImplicitParameter",
             "kind": "fail",
-            "level": "warning",
+            "level": "note",
             "message": {
-              "text": "Variable is never modified, so it can be declared using 'val'",
-              "markdown": "Variable is never modified, so it can be declared using 'val'"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-context/src/main/kotlin/com/asyncapi/kotlinasyncapi/context/annotation/processor/AsyncApiComponentProcessor.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 18,
-                    "startColumn": 21,
-                    "charOffset": 888,
-                    "charLength": 3,
-                    "snippet": {
-                      "text": "var"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 16,
-                    "startColumn": 1,
-                    "charOffset": 743,
-                    "charLength": 295,
-                    "snippet": {
-                      "text": "            channels {\n                context.functions.filter { it.hasAnnotation<Channel>() }.forEach { currentFunction ->\n                    var currentAnnotation = currentFunction.findAnnotation<Channel>()!!\n                    currentAnnotation.toChannel()\n                        .apply {"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-context",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "cc35622200dd9db4",
-              "equalIndicator/v1": "499fbd606c582a5bcc082630315ad29a32e708cd21dcdab88cc3b28ae2902763"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiPackageInfoExtension\" is never used",
-              "markdown": "Function \"asyncApiPackageInfoExtension\" is never used"
+              "text": "Implicit parameter 'it' of enclosing lambda is shadowed",
+              "markdown": "Implicit parameter 'it' of enclosing lambda is shadowed"
             },
             "locations": [
               {
@@ -60671,22 +60613,22 @@
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 60,
-                    "startColumn": 14,
-                    "charOffset": 3057,
-                    "charLength": 28,
+                    "startLine": 153,
+                    "startColumn": 64,
+                    "charOffset": 6373,
+                    "charLength": 2,
                     "snippet": {
-                      "text": "asyncApiPackageInfoExtension"
+                      "text": "it"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 58,
+                    "startLine": 151,
                     "startColumn": 1,
-                    "charOffset": 3033,
-                    "charLength": 188,
+                    "charOffset": 6178,
+                    "charLength": 251,
                     "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiPackageInfoExtension(packageInfoProvider: AsyncApiContextProvider) =\n        packageInfoProvider.asyncApi?.let { AsyncApiExtension.from(order = -100, it) }\n"
+                      "text": "        context.getResource(asyncApiProperties.script.sourcePath).takeIf { it.exists() }?.let {\n            AsyncApiExtension.from(\n                script = it.inputStream.bufferedReader().use { it.readText() }.toScriptSource()\n            )\n        }"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -60700,12 +60642,12 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "d72619d69b43fecc",
-              "equalIndicator/v1": "0f1f13e2139d6db79e77fa874fcf7ef2cb1986b9856cf4f5ca03b715b253ccd3"
+              "equalIndicator/v2": "0647332f465390f9",
+              "equalIndicator/v1": "56344435de06985ab9a202432336c15a138f4a6e19ba4a7e0d325a128b44d3c3"
             },
             "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
+              "ideaSeverity": "WEAK WARNING",
+              "qodanaSeverity": "Moderate",
               "problemType": "REGULAR",
               "hasFixes": true,
               "tags": [
@@ -60718,91 +60660,33 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"asyncApiComponentProcessor\" is never used",
-              "markdown": "Function \"asyncApiComponentProcessor\" is never used"
+              "text": "Function \"stomp\" is never used",
+              "markdown": "Function \"stomp\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 109,
-                    "startColumn": 14,
-                    "charOffset": 4703,
-                    "charLength": 26,
-                    "snippet": {
-                      "text": "asyncApiComponentProcessor"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 107,
-                    "startColumn": 1,
-                    "charOffset": 4679,
-                    "charLength": 92,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiComponentProcessor() =\n        AsyncApiComponentProcessor()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "f438777b3410211d",
-              "equalIndicator/v1": "13438613f9471ea7840283a3dedee999031d29e54c6a8f6ce2e38292d6d2ab2f"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"mqtt5\" is never used",
-              "markdown": "Function \"mqtt5\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 56,
+                    "startLine": 75,
                     "startColumn": 16,
-                    "charOffset": 2360,
+                    "charOffset": 3314,
                     "charLength": 5,
                     "snippet": {
-                      "text": "mqtt5"
+                      "text": "stomp"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 54,
+                    "startLine": 73,
                     "startColumn": 1,
-                    "charOffset": 2283,
+                    "charOffset": 3240,
                     "charLength": 206,
                     "snippet": {
-                      "text": "        ServerBinding.MQTT().apply(build).also { mqtt = it }\n\n    inline fun mqtt5(build: ServerBinding.MQTT5.() -> Unit): ServerBinding.MQTT5 =\n        ServerBinding.MQTT5.apply(build).also { mqtt5 = it }\n"
+                      "text": "        ChannelBinding.SQS.apply(build).also { sqs = it }\n\n    inline fun stomp(build: ChannelBinding.STOMP.() -> Unit): ChannelBinding.STOMP =\n        ChannelBinding.STOMP.apply(build).also { stomp = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -60816,8 +60700,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "c46ea8eb7c440b8b",
-              "equalIndicator/v1": "18b3cbe1ca57e3ca366fa21275f116c82eeafd383a3c3463382d6800ab5e5e60"
+              "equalIndicator/v2": "5ef49bd1f191a935",
+              "equalIndicator/v1": "0010efd5f1c85d926b915d77aad6d7a094a1ef7f384ff3ef79c40f9d7457342b"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -60833,205 +60717,33 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"packageInfoProvider\" is never used",
-              "markdown": "Function \"packageInfoProvider\" is never used"
+              "text": "Function \"durablePermitted\" is never used",
+              "markdown": "Function \"durablePermitted\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 49,
-                    "startColumn": 14,
-                    "charOffset": 2717,
-                    "charLength": 19,
-                    "snippet": {
-                      "text": "packageInfoProvider"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 47,
-                    "startColumn": 1,
-                    "charOffset": 2693,
-                    "charLength": 174,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun packageInfoProvider(context: ApplicationContext) =\n        packageFromContext(context)?.let {\n            PackageInfoProvider(applicationPackage = it)"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "199e74d256c8e007",
-              "equalIndicator/v1": "19a855426d471fefcc808de7f1cd048c0b2ff5c51f07580704ed911a063f543f"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"multiEndpointServer\" is never used",
-              "markdown": "Function \"multiEndpointServer\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 160,
-                    "startColumn": 13,
-                    "charOffset": 6013,
-                    "charLength": 19,
-                    "snippet": {
-                      "text": "multiEndpointServer"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 158,
-                    "startColumn": 1,
-                    "charOffset": 5957,
-                    "charLength": 155,
-                    "snippet": {
-                      "text": "            value.also { cipherSpec = it }\n\n        fun multiEndpointServer(value: Boolean): Boolean =\n            value.also { multiEndpointServer = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "89c5050409f2cf5c",
-              "equalIndicator/v1": "1b0f64969233bd736a239cc73fee501dadce838c0f45389566858dacc26738cb"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"anypointmq\" is never used",
-              "markdown": "Function \"anypointmq\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 44,
-                    "startColumn": 16,
-                    "charOffset": 1763,
-                    "charLength": 10,
-                    "snippet": {
-                      "text": "anypointmq"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 42,
-                    "startColumn": 1,
-                    "charOffset": 1686,
-                    "charLength": 231,
-                    "snippet": {
-                      "text": "        ServerBinding.Kafka.apply(build).also { kafka = it }\n\n    inline fun anypointmq(build: ServerBinding.AnypointMQ.() -> Unit): ServerBinding.AnypointMQ =\n        ServerBinding.AnypointMQ.apply(build).also { anypointmq = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "d6fc693163bc5b03",
-              "equalIndicator/v1": "1faa322726f52022cc4560de5e54d9f2c5ac31a226417c92da58cff048083d39"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"correlationIdRef\" is never used",
-              "markdown": "Function \"correlationIdRef\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/Message.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 72,
-                    "startColumn": 16,
-                    "charOffset": 2583,
+                    "startLine": 251,
+                    "startColumn": 17,
+                    "charOffset": 9128,
                     "charLength": 16,
                     "snippet": {
-                      "text": "correlationIdRef"
+                      "text": "durablePermitted"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 70,
+                    "startLine": 249,
                     "startColumn": 1,
-                    "charOffset": 2502,
-                    "charLength": 201,
+                    "charOffset": 9064,
+                    "charLength": 161,
                     "snippet": {
-                      "text": "        CorrelationID().apply(build).also { correlationId = it }\n\n    inline fun correlationIdRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { correlationId = it }\n"
+                      "text": "                value.also { objectName = it }\n\n            fun durablePermitted(value: Boolean): Boolean =\n                value.also { durablePermitted = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -61045,410 +60757,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "f800538763f7f91c",
-              "equalIndicator/v1": "24efc6f7a874d7a36892fc808ad1c07f49a490c4ba88bfaf8a0e81bb5c4b8386"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"sns\" is never used",
-              "markdown": "Function \"sns\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 65,
-                    "startColumn": 16,
-                    "charOffset": 2780,
-                    "charLength": 3,
-                    "snippet": {
-                      "text": "sns"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 63,
-                    "startColumn": 1,
-                    "charOffset": 2707,
-                    "charLength": 192,
-                    "snippet": {
-                      "text": "        ServerBinding.JMS.apply(build).also { jms = it }\n\n    inline fun sns(build: ServerBinding.SNS.() -> Unit): ServerBinding.SNS =\n        ServerBinding.SNS.apply(build).also { sns = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "9c8dfce879a268dc",
-              "equalIndicator/v1": "2a25f1ac83855c1e74189965ffe5eb6cd4d10f42bac0fc7eb4e95f6f69f0ca4c"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"messageProcessor\" is never used",
-              "markdown": "Function \"messageProcessor\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 97,
-                    "startColumn": 14,
-                    "charOffset": 4489,
-                    "charLength": 16,
-                    "snippet": {
-                      "text": "messageProcessor"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 95,
-                    "startColumn": 1,
-                    "charOffset": 4465,
-                    "charLength": 72,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun messageProcessor() =\n        MessageProcessor()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "4e2df139b9205a17",
-              "equalIndicator/v1": "2f7758bdf7c6236d1a2fb84a2e437c84b40dc023a515841b2c63c509ef658807"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"schemaProcessor\" is never used",
-              "markdown": "Function \"schemaProcessor\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 101,
-                    "startColumn": 14,
-                    "charOffset": 4561,
-                    "charLength": 15,
-                    "snippet": {
-                      "text": "schemaProcessor"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 99,
-                    "startColumn": 1,
-                    "charOffset": 4537,
-                    "charLength": 70,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun schemaProcessor() =\n        SchemaProcessor()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "3948bd7e923ddc47",
-              "equalIndicator/v1": "305b8d666ce3c4fa57d6ae48b914583ca7a0839d34009ec53c2f6eadd494930a"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"channelProcessor\" is never used",
-              "markdown": "Function \"channelProcessor\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 105,
-                    "startColumn": 14,
-                    "charOffset": 4631,
-                    "charLength": 16,
-                    "snippet": {
-                      "text": "channelProcessor"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 103,
-                    "startColumn": 1,
-                    "charOffset": 4607,
-                    "charLength": 72,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun channelProcessor() =\n        ChannelProcessor()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "b0b1689781a8a314",
-              "equalIndicator/v1": "3e341a744ec744aa4148c4e7fe8acbc39eb7df216813cd743b9d3ee51a052f2f"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"heartBeatInterval\" is never used",
-              "markdown": "Function \"heartBeatInterval\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 163,
-                    "startColumn": 13,
-                    "charOffset": 6125,
-                    "charLength": 17,
-                    "snippet": {
-                      "text": "heartBeatInterval"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 161,
-                    "startColumn": 1,
-                    "charOffset": 6060,
-                    "charLength": 152,
-                    "snippet": {
-                      "text": "            value.also { multiEndpointServer = it }\n\n        fun heartBeatInterval(value: Int): Int =\n            value.also { heartBeatInterval = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "f7ba7b0156f62d88",
-              "equalIndicator/v1": "459134a3d4c7914c9f286c145f363b0c25973dd80fe5a5a1f07c3b2265a88cd7"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"msgVpn\" is never used",
-              "markdown": "Function \"msgVpn\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 139,
-                    "startColumn": 13,
-                    "charOffset": 5339,
-                    "charLength": 6,
-                    "snippet": {
-                      "text": "msgVpn"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 137,
-                    "startColumn": 1,
-                    "charOffset": 5279,
-                    "charLength": 136,
-                    "snippet": {
-                      "text": "            value.also { bindingVersion = it }\n\n        fun msgVpn(value: String): String =\n            value.also { msgVpn = it }\n    }"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "14cf13c9ddbc9cb0",
-              "equalIndicator/v1": "487ccf7e145a972ce7e0c940693216e87134b04abeb70e05531036eaa7574b21"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"cipherSpec\" is never used",
-              "markdown": "Function \"cipherSpec\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 157,
-                    "startColumn": 13,
-                    "charOffset": 5921,
-                    "charLength": 10,
-                    "snippet": {
-                      "text": "cipherSpec"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 155,
-                    "startColumn": 1,
-                    "charOffset": 5855,
-                    "charLength": 145,
-                    "snippet": {
-                      "text": "            value.also { ccdtQueueManagerName = it }\n\n        fun cipherSpec(value: String): String =\n            value.also { cipherSpec = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "e4f79b4e52651b14",
-              "equalIndicator/v1": "575066df2ec66fd4dcb0c9f81600b2fbc641111990bc2669dc447f4d2e7ec73f"
+              "equalIndicator/v2": "9f3c9d737087fb89",
+              "equalIndicator/v1": "001d4d144bd06aaa213109d7a202c6421b4ac244415925c1110bf996710e569b"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -61471,13 +60781,13 @@
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 41,
+                    "startLine": 42,
                     "startColumn": 16,
-                    "charOffset": 1618,
+                    "charOffset": 1697,
                     "charLength": 5,
                     "snippet": {
                       "text": "kafka"
@@ -61485,12 +60795,12 @@
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 39,
+                    "startLine": 40,
                     "startColumn": 1,
-                    "charOffset": 1539,
-                    "charLength": 208,
+                    "charOffset": 1615,
+                    "charLength": 214,
                     "snippet": {
-                      "text": "        ServerBinding.WebSockets.apply(build).also { ws = it }\n\n    inline fun kafka(build: ServerBinding.Kafka.() -> Unit): ServerBinding.Kafka =\n        ServerBinding.Kafka.apply(build).also { kafka = it }\n"
+                      "text": "        ChannelBinding.WebSockets().apply(build).also { ws = it }\n\n    inline fun kafka(build: ChannelBinding.Kafka.() -> Unit): ChannelBinding.Kafka =\n        ChannelBinding.Kafka.apply(build).also { kafka = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -61504,1157 +60814,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "027fcb349905029d",
-              "equalIndicator/v1": "5917a11809b9f66864ca88057b659ce37a190b57d72a982fba4a3d642fe453a9"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiPackageResourceExtension\" is never used",
-              "markdown": "Function \"asyncApiPackageResourceExtension\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 88,
-                    "startColumn": 14,
-                    "charOffset": 4095,
-                    "charLength": 32,
-                    "snippet": {
-                      "text": "asyncApiPackageResourceExtension"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 86,
-                    "startColumn": 1,
-                    "charOffset": 4071,
-                    "charLength": 211,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiPackageResourceExtension(packageResourceProvider: AsyncApiContextProvider) =\n        packageResourceProvider.asyncApi?.let { AsyncApiExtension.from(order = -10, resource = it) }\n}"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "9bf4bc388c464cb6",
-              "equalIndicator/v1": "602941070644ee4b6cd66d0056d91516e3613d64133f7a3971af76b703154d58"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"annotationProvider\" is never used",
-              "markdown": "Function \"annotationProvider\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 117,
-                    "startColumn": 14,
-                    "charOffset": 4876,
-                    "charLength": 18,
-                    "snippet": {
-                      "text": "annotationProvider"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 115,
-                    "startColumn": 1,
-                    "charOffset": 4852,
-                    "charLength": 116,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun annotationProvider(\n        context: ApplicationContext,\n        scanner: AnnotationScanner,"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "4d7504331530444d",
-              "equalIndicator/v1": "622fe19878486ea850c5c5d267ebad197e00c7d1d0880be05d26d8a69b05747f"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"amqp1\" is never used",
-              "markdown": "Function \"amqp1\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 50,
-                    "startColumn": 16,
-                    "charOffset": 2073,
-                    "charLength": 5,
-                    "snippet": {
-                      "text": "amqp1"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 48,
-                    "startColumn": 1,
-                    "charOffset": 1998,
-                    "charLength": 204,
-                    "snippet": {
-                      "text": "        ServerBinding.AMQP.apply(build).also { amqp = it }\n\n    inline fun amqp1(build: ServerBinding.AMQP1.() -> Unit): ServerBinding.AMQP1 =\n        ServerBinding.AMQP1.apply(build).also { amqp1 = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "75dbdce841431ddb",
-              "equalIndicator/v1": "6727fe076dd8931bd1d13c6f88049d6ac0f784cee60d991a343f530b92321f05"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"jms\" is never used",
-              "markdown": "Function \"jms\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 62,
-                    "startColumn": 16,
-                    "charOffset": 2645,
-                    "charLength": 3,
-                    "snippet": {
-                      "text": "jms"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 60,
-                    "startColumn": 1,
-                    "charOffset": 2570,
-                    "charLength": 194,
-                    "snippet": {
-                      "text": "        ServerBinding.NATS.apply(build).also { nats = it }\n\n    inline fun jms(build: ServerBinding.JMS.() -> Unit): ServerBinding.JMS =\n        ServerBinding.JMS.apply(build).also { jms = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "b4e4f4aff73c4c15",
-              "equalIndicator/v1": "7847b80e1e5edf9d1c3eaf8fe6d9753a3f1e4ffce875708a07a37dae7661e9cd"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"annotationScanner\" is never used",
-              "markdown": "Function \"annotationScanner\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 113,
-                    "startColumn": 14,
-                    "charOffset": 4795,
-                    "charLength": 17,
-                    "snippet": {
-                      "text": "annotationScanner"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 111,
-                    "startColumn": 1,
-                    "charOffset": 4771,
-                    "charLength": 81,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun annotationScanner() =\n        DefaultAnnotationScanner()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "25f40b82c0445ad0",
-              "equalIndicator/v1": "788977f995cf1a1b1fe2631c10e2cf8d82610fcf4e3085ff0e7182ca04457864"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"solace\" is never used",
-              "markdown": "Function \"solace\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 68,
-                    "startColumn": 16,
-                    "charOffset": 2915,
-                    "charLength": 6,
-                    "snippet": {
-                      "text": "solace"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 66,
-                    "startColumn": 1,
-                    "charOffset": 2842,
-                    "charLength": 209,
-                    "snippet": {
-                      "text": "        ServerBinding.SNS.apply(build).also { sns = it }\n\n    inline fun solace(build: ServerBinding.Solace.() -> Unit): ServerBinding.Solace =\n        ServerBinding.Solace().apply(build).also { solace = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "9e5644c85cb211e1",
-              "equalIndicator/v1": "78e52e9b640deaa3478138fdb8c2fe8af5e51cc2696efe84a54a76c1e1a0fdb7"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"stomp\" is never used",
-              "markdown": "Function \"stomp\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 74,
-                    "startColumn": 16,
-                    "charOffset": 3202,
-                    "charLength": 5,
-                    "snippet": {
-                      "text": "stomp"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 72,
-                    "startColumn": 1,
-                    "charOffset": 3129,
-                    "charLength": 202,
-                    "snippet": {
-                      "text": "        ServerBinding.SQS.apply(build).also { sqs = it }\n\n    inline fun stomp(build: ServerBinding.STOMP.() -> Unit): ServerBinding.STOMP =\n        ServerBinding.STOMP.apply(build).also { stomp = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "b45eaa03b6d07381",
-              "equalIndicator/v1": "7eca331adc5b632c358726a011441926ec39675f12a69e76f53050d808f5d7f4"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiService\" is never used",
-              "markdown": "Function \"asyncApiService\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 70,
-                    "startColumn": 14,
-                    "charOffset": 3391,
-                    "charLength": 15,
-                    "snippet": {
-                      "text": "asyncApiService"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 68,
-                    "startColumn": 1,
-                    "charOffset": 3367,
-                    "charLength": 139,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiService(extensions: List<AsyncApiExtension>): AsyncApiService =\n        DefaultAsyncApiService(extensions)\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "5e5f35283e978c9e",
-              "equalIndicator/v1": "7f71f3014bcae0530b2e3a4e5135bb4a8226768913a8279c1a5d230e44802d35"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiScriptExtension\" is never used",
-              "markdown": "Function \"asyncApiScriptExtension\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 150,
-                    "startColumn": 14,
-                    "charOffset": 6083,
-                    "charLength": 23,
-                    "snippet": {
-                      "text": "asyncApiScriptExtension"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 148,
-                    "startColumn": 1,
-                    "charOffset": 6059,
-                    "charLength": 250,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiScriptExtension(context: ApplicationContext, asyncApiProperties: AsyncApiProperties) =\n        context.getResource(asyncApiProperties.script.sourcePath).takeIf { it.exists() }?.let {\n            AsyncApiExtension.from("
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "73230812583e2591",
-              "equalIndicator/v1": "82656511ddb2cb3c173ee75a264497ce1e5c7f6dc52230ad1deead52d45f21ec"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiSerializer\" is never used",
-              "markdown": "Function \"asyncApiSerializer\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 45,
-                    "startColumn": 14,
-                    "charOffset": 2614,
-                    "charLength": 18,
-                    "snippet": {
-                      "text": "asyncApiSerializer"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 43,
-                    "startColumn": 1,
-                    "charOffset": 2561,
-                    "charLength": 132,
-                    "snippet": {
-                      "text": "    @Bean\n    @ConditionalOnMissingBean\n    open fun asyncApiSerializer(): AsyncApiSerializer =\n        DefaultAsyncApiSerializer()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "80df30c4b9d768e7",
-              "equalIndicator/v1": "8c6982dcef8118456f8f1deef90bb273a2c91be5ad7b2b1ed32ec4484d8460db"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiAnnotationExtension\" is never used",
-              "markdown": "Function \"asyncApiAnnotationExtension\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 137,
-                    "startColumn": 14,
-                    "charOffset": 5704,
-                    "charLength": 27,
-                    "snippet": {
-                      "text": "asyncApiAnnotationExtension"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 135,
-                    "startColumn": 1,
-                    "charOffset": 5680,
-                    "charLength": 182,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiAnnotationExtension(annotationProvider: AsyncApiContextProvider?) =\n        annotationProvider?.let {\n            AsyncApiExtension.from(order = -1) {"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "898deaa2842ac8cc",
-              "equalIndicator/v1": "8ec1e73ced68c3819e66256623fccc09c2306e8d1b4909756b02d0121a59249e"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"ibmmq\" is never used",
-              "markdown": "Function \"ibmmq\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 83,
-                    "startColumn": 16,
-                    "charOffset": 3647,
-                    "charLength": 5,
-                    "snippet": {
-                      "text": "ibmmq"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 81,
-                    "startColumn": 1,
-                    "charOffset": 3566,
-                    "charLength": 213,
-                    "snippet": {
-                      "text": "        ServerBinding.Mercure.apply(build).also { mercure = it }\n\n    inline fun ibmmq(build: ServerBinding.IBMMQ.() -> Unit): ServerBinding.IBMMQ =\n        ServerBinding.IBMMQ().apply(build).also { ibmmq = it }\n}"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "05d80529d60a82ba",
-              "equalIndicator/v1": "966c41887417d5af44c484fcfb31c327389dc33f2f2882390e695b716320272e"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"asyncApiDefaultChannelsExtension\" is never used",
-              "markdown": "Function \"asyncApiDefaultChannelsExtension\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 64,
-                    "startColumn": 14,
-                    "charOffset": 3245,
-                    "charLength": 32,
-                    "snippet": {
-                      "text": "asyncApiDefaultChannelsExtension"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 62,
-                    "startColumn": 1,
-                    "charOffset": 3221,
-                    "charLength": 135,
-                    "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiDefaultChannelsExtension() =\n        AsyncApiExtension.builder(order = -100) {\n            channels { }"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "0084af42b2dd6e1d",
-              "equalIndicator/v1": "97e31bec5b8dd585599420bfb66475a79d8a34b4bdd2f77def68b6cd58667951"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"variable\" is never used",
-              "markdown": "Function \"variable\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerVariable.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 8,
-                    "startColumn": 16,
-                    "charOffset": 265,
-                    "charLength": 8,
-                    "snippet": {
-                      "text": "variable"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 6,
-                    "startColumn": 1,
-                    "charOffset": 161,
-                    "charLength": 238,
-                    "snippet": {
-                      "text": "@AsyncApiComponent\nclass ReferencableServerVariablesMap : LinkedHashMap<String, Any>() {\n    inline fun variable(key: String, build: ServerVariable.() -> Unit): ServerVariable =\n        ServerVariable().apply(build).also { put(key, it) }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "be054eb1212181f8",
-              "equalIndicator/v1": "9a8802d0a53a24c00bfb040577b49cb4745a20194eff84011dc7d214f0ac896d"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"ws\" is never used",
-              "markdown": "Function \"ws\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 38,
-                    "startColumn": 16,
-                    "charOffset": 1464,
-                    "charLength": 2,
-                    "snippet": {
-                      "text": "ws"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 36,
-                    "startColumn": 1,
-                    "charOffset": 1389,
-                    "charLength": 213,
-                    "snippet": {
-                      "text": "        ServerBinding.HTTP.apply(build).also { http = it }\n\n    inline fun ws(build: ServerBinding.WebSockets.() -> Unit): ServerBinding.WebSockets =\n        ServerBinding.WebSockets.apply(build).also { ws = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "16709c5d3e840c98",
-              "equalIndicator/v1": "9b2464dd79d64f8747d2826ade52f2e68caf0d2cb86423e5a100b4c79a6bd5df"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"bindingsRef\" is never used",
-              "markdown": "Function \"bindingsRef\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/OperationTrait.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 53,
-                    "startColumn": 16,
-                    "charOffset": 1927,
-                    "charLength": 11,
-                    "snippet": {
-                      "text": "bindingsRef"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 51,
-                    "startColumn": 1,
-                    "charOffset": 1847,
-                    "charLength": 191,
-                    "snippet": {
-                      "text": "        OperationBindings().apply(build).also { bindings = it }\n\n    inline fun bindingsRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { bindings = it }\n}"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "07384e9e7e0a33b1",
-              "equalIndicator/v1": "aa235b086000f37839dc3cf304ae415df9824eae49c819d6bd8b2b93f0367cf1"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"sqs\" is never used",
-              "markdown": "Function \"sqs\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 71,
-                    "startColumn": 16,
-                    "charOffset": 3067,
-                    "charLength": 3,
-                    "snippet": {
-                      "text": "sqs"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 69,
-                    "startColumn": 1,
-                    "charOffset": 2986,
-                    "charLength": 200,
-                    "snippet": {
-                      "text": "        ServerBinding.Solace().apply(build).also { solace = it }\n\n    inline fun sqs(build: ServerBinding.SQS.() -> Unit): ServerBinding.SQS =\n        ServerBinding.SQS.apply(build).also { sqs = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "d22600c62bcdd3f7",
-              "equalIndicator/v1": "ab9364d5e1fe50f69112a51c83ce3d10fa0eccb989ec1670d0dc39b445959dcb"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"payloadRef\" is never used",
-              "markdown": "Function \"payloadRef\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/Message.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 66,
-                    "startColumn": 16,
-                    "charOffset": 2314,
-                    "charLength": 10,
-                    "snippet": {
-                      "text": "payloadRef"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 64,
-                    "startColumn": 1,
-                    "charOffset": 2246,
-                    "charLength": 176,
-                    "snippet": {
-                      "text": "        Schema().apply(build).also { payload = it }\n\n    inline fun payloadRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { payload = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "0ad8a14c952c6164",
-              "equalIndicator/v1": "b25fa158513d7b2b19b742de7745cc238fea5c35866386b97c9f87d9dbef6b5f"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Class \"AsyncApiConfiguration\" is never used",
-              "markdown": "Class \"AsyncApiConfiguration\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-examples/kotlin-asyncapi-spring-boot-example/src/main/kotlin/com/asyncapi/kotlinasyncapi/example/spring/AsyncApiConfiguration.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 8,
-                    "startColumn": 16,
-                    "charOffset": 263,
-                    "charLength": 21,
-                    "snippet": {
-                      "text": "AsyncApiConfiguration"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 6,
-                    "startColumn": 1,
-                    "charOffset": 232,
-                    "charLength": 65,
-                    "snippet": {
-                      "text": "\n@Configuration\ninternal class AsyncApiConfiguration {\n\n    @Bean"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-boot-example",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "b48d54ae9510fdd6",
-              "equalIndicator/v1": "b40991372bbd3a3dae0c93191d1ad0598186b48a994d50febbad60e6a84a1831"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"trait\" is never used",
-              "markdown": "Function \"trait\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/OperationTrait.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 19,
-                    "startColumn": 16,
-                    "charOffset": 706,
-                    "charLength": 5,
-                    "snippet": {
-                      "text": "trait"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 17,
-                    "startColumn": 1,
-                    "charOffset": 602,
-                    "charLength": 235,
-                    "snippet": {
-                      "text": "@AsyncApiComponent\nclass ReferencableOperationTraitsMap : LinkedHashMap<String, Any>() {\n    inline fun trait(key: String, build: OperationTrait.() -> Unit): OperationTrait =\n        OperationTrait().apply(build).also { put(key, it) }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "0ac4bd157d487c17",
-              "equalIndicator/v1": "b8a406e59af90d8b667246659a104ce2d9dc6b97dff1e4711a5e9b856e6a088e"
+              "equalIndicator/v2": "2ecf66744164f225",
+              "equalIndicator/v1": "012ba7d683fb612ca845c41ac38d213c8e4f753fa42111c61f41b03de2468347"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -62677,13 +60838,13 @@
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 77,
+                    "startLine": 78,
                     "startColumn": 16,
-                    "charOffset": 3347,
+                    "charOffset": 3462,
                     "charLength": 5,
                     "snippet": {
                       "text": "redis"
@@ -62691,12 +60852,12 @@
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 75,
+                    "startLine": 76,
                     "startColumn": 1,
-                    "charOffset": 3270,
-                    "charLength": 206,
+                    "charOffset": 3384,
+                    "charLength": 210,
                     "snippet": {
-                      "text": "        ServerBinding.STOMP.apply(build).also { stomp = it }\n\n    inline fun redis(build: ServerBinding.Redis.() -> Unit): ServerBinding.Redis =\n        ServerBinding.Redis.apply(build).also { redis = it }\n"
+                      "text": "        ChannelBinding.STOMP.apply(build).also { stomp = it }\n\n    inline fun redis(build: ChannelBinding.Redis.() -> Unit): ChannelBinding.Redis =\n        ChannelBinding.Redis.apply(build).also { redis = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -62710,8 +60871,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "485c026ee0b43b3b",
-              "equalIndicator/v1": "c7fc4ebd4cb28b0f304f29e18437cccb4b2faf573a7c9ac96863f380dab5e09c"
+              "equalIndicator/v2": "91bd736eb211eeb0",
+              "equalIndicator/v1": "087fea7721da24025acb2a79fede12faf1066c2b04248a3d31f1e4311e2bf90e"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -62727,54 +60888,53 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"asyncApiController\" is never used",
-              "markdown": "Function \"asyncApiController\" is never used"
+              "text": "Function \"topic\" is never used",
+              "markdown": "Function \"topic\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 74,
-                    "startColumn": 14,
-                    "charOffset": 3530,
-                    "charLength": 18,
+                    "startLine": 215,
+                    "startColumn": 20,
+                    "charOffset": 7957,
+                    "charLength": 5,
                     "snippet": {
-                      "text": "asyncApiController"
+                      "text": "topic"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 72,
+                    "startLine": 213,
                     "startColumn": 1,
-                    "charOffset": 3506,
-                    "charLength": 172,
+                    "charOffset": 7884,
+                    "charLength": 166,
                     "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiController(service: AsyncApiService, serializer: AsyncApiSerializer): AsyncApiController =\n        AsyncApiController(service, serializer)\n}"
+                      "text": "            Queue().apply(build).also { queue = it }\n\n        inline fun topic(build: Topic.() -> Unit): Topic =\n            Topic().apply(build).also { topic = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
                 },
                 "logicalLocations": [
                   {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
                     "kind": "module"
                   }
                 ]
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "bb4b65fe681cf6dc",
-              "equalIndicator/v1": "ccd9cb848389502385b102296fd811c46b91a1cc4a7691d057e11b1fe1dc871c"
+              "equalIndicator/v2": "ac441117563f780c",
+              "equalIndicator/v1": "1729b23827f2ae475ace9834970c2ff92b31842b526911cfe0dded4976e1ad5e"
             },
             "properties": {
               "ideaSeverity": "WARNING",
               "qodanaSeverity": "High",
               "problemType": "REGULAR",
-              "hasFixes": true,
               "tags": [
                 "kotlin"
               ]
@@ -62785,54 +60945,53 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"asyncApiMarkerBean\" is never used",
-              "markdown": "Function \"asyncApiMarkerBean\" is never used"
+              "text": "Function \"destination\" is never used",
+              "markdown": "Function \"destination\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 163,
-                    "startColumn": 14,
-                    "charOffset": 6619,
-                    "charLength": 18,
+                    "startLine": 121,
+                    "startColumn": 13,
+                    "charOffset": 5008,
+                    "charLength": 11,
                     "snippet": {
-                      "text": "asyncApiMarkerBean"
+                      "text": "destination"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 161,
+                    "startLine": 119,
                     "startColumn": 1,
-                    "charOffset": 6595,
-                    "charLength": 84,
+                    "charOffset": 4952,
+                    "charLength": 137,
                     "snippet": {
-                      "text": "\n    @Bean\n    open fun asyncApiMarkerBean(): Marker {\n        return Marker()\n    }"
+                      "text": "        var bindingVersion: String? = null\n\n        fun destination(value: String): String =\n            value.also { destination = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
                 },
                 "logicalLocations": [
                   {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
                     "kind": "module"
                   }
                 ]
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "b23f8e4dd26444f9",
-              "equalIndicator/v1": "ce00522f9573bb236518b0cf83d3b0f54a87fedeb0b5bcb4299ec6bcdb5d12fb"
+              "equalIndicator/v2": "73522e86a2b8e7c9",
+              "equalIndicator/v1": "1ebc3f7f56e7610ff5e4097f2bf4d01736b4d748161096daaf5b1e93dc137994"
             },
             "properties": {
               "ideaSeverity": "WARNING",
               "qodanaSeverity": "High",
               "problemType": "REGULAR",
-              "hasFixes": true,
               "tags": [
                 "kotlin"
               ]
@@ -62843,91 +61002,33 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"asyncApiProperties\" is never used",
-              "markdown": "Function \"asyncApiProperties\" is never used"
+              "text": "Function \"objectName\" is never used",
+              "markdown": "Function \"objectName\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 56,
-                    "startColumn": 14,
-                    "charOffset": 2981,
-                    "charLength": 18,
-                    "snippet": {
-                      "text": "asyncApiProperties"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 54,
-                    "startColumn": 1,
-                    "charOffset": 2879,
-                    "charLength": 154,
-                    "snippet": {
-                      "text": "    @Bean\n    @ConfigurationProperties(prefix = \"asyncapi\", ignoreUnknownFields = false)\n    open fun asyncApiProperties() =\n        AsyncApiProperties()\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "eee0b1ef099677c4",
-              "equalIndicator/v1": "d3139666e8152bc4862048dc3ab956254500d9fe793b92b621ae38c0c43ef6b1"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "hasFixes": true,
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"headersRef\" is never used",
-              "markdown": "Function \"headersRef\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/Message.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 60,
-                    "startColumn": 16,
-                    "charOffset": 2078,
+                    "startLine": 229,
+                    "startColumn": 17,
+                    "charOffset": 8414,
                     "charLength": 10,
                     "snippet": {
-                      "text": "headersRef"
+                      "text": "objectName"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 58,
+                    "startLine": 227,
                     "startColumn": 1,
-                    "charOffset": 2010,
-                    "charLength": 176,
+                    "charOffset": 8354,
+                    "charLength": 143,
                     "snippet": {
-                      "text": "        Schema().apply(build).also { headers = it }\n\n    inline fun headersRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { headers = it }\n"
+                      "text": "            var exclusive: Boolean? = null\n\n            fun objectName(value: String): String =\n                value.also { objectName = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -62941,8 +61042,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "e8b1cc22ed6b4536",
-              "equalIndicator/v1": "d4c3041c0daf1aaa3921bf856f5c91dc1830507be9985b2fee8e1d5a95fd7f29"
+              "equalIndicator/v2": "6bdf65f64efc0e8b",
+              "equalIndicator/v1": "2528c2d1b8f4257a402fe85eaaf003ba93f4db6695f1d84295c10292661662fa"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -62965,13 +61066,13 @@
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 80,
+                    "startLine": 81,
                     "startColumn": 16,
-                    "charOffset": 3492,
+                    "charOffset": 3610,
                     "charLength": 7,
                     "snippet": {
                       "text": "mercure"
@@ -62979,12 +61080,12 @@
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 78,
+                    "startLine": 79,
                     "startColumn": 1,
-                    "charOffset": 3415,
-                    "charLength": 216,
+                    "charOffset": 3532,
+                    "charLength": 220,
                     "snippet": {
-                      "text": "        ServerBinding.Redis.apply(build).also { redis = it }\n\n    inline fun mercure(build: ServerBinding.Mercure.() -> Unit): ServerBinding.Mercure =\n        ServerBinding.Mercure.apply(build).also { mercure = it }\n"
+                      "text": "        ChannelBinding.Redis.apply(build).also { redis = it }\n\n    inline fun mercure(build: ChannelBinding.Mercure.() -> Unit): ChannelBinding.Mercure =\n        ChannelBinding.Mercure.apply(build).also { mercure = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -62998,8 +61099,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "fcd1c6f8c6ad6887",
-              "equalIndicator/v1": "dc4ecd7d414af912c728399a4d26ca4ed31b8c05394d79bbb995f32e550dfb64"
+              "equalIndicator/v2": "880d7c8b4be3a286",
+              "equalIndicator/v1": "325eab16e1e3cceba0de9d75fc5f2de58acc07fcc4654b674e74b57eed19ef30"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -63015,54 +61116,452 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"packageResourceProvider\" is never used",
-              "markdown": "Function \"packageResourceProvider\" is never used"
+              "text": "Function \"amqp1\" is never used",
+              "markdown": "Function \"amqp1\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-spring-web/src/main/kotlin/com/asyncapi/kotlinasyncapi/springweb/AsyncApiAutoConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 51,
+                    "startColumn": 16,
+                    "charOffset": 2165,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "amqp1"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 49,
+                    "startColumn": 1,
+                    "charOffset": 2087,
+                    "charLength": 210,
+                    "snippet": {
+                      "text": "        ChannelBinding.AMQP().apply(build).also { amqp = it }\n\n    inline fun amqp1(build: ChannelBinding.AMQP1.() -> Unit): ChannelBinding.AMQP1 =\n        ChannelBinding.AMQP1.apply(build).also { amqp1 = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "215cd0e449c7b184",
+              "equalIndicator/v1": "37509e12922c36962c255bfe47d957af64feea093ab8795c00838769c92a177b"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"exclusive\" is never used",
+              "markdown": "Function \"exclusive\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 235,
+                    "startColumn": 17,
+                    "charOffset": 8622,
+                    "charLength": 9,
+                    "snippet": {
+                      "text": "exclusive"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 233,
+                    "startColumn": 1,
+                    "charOffset": 8555,
+                    "charLength": 159,
+                    "snippet": {
+                      "text": "                value.also { isPartitioned = it }\n\n            fun exclusive(value: Boolean): Boolean =\n                value.also { exclusive = it }\n        }"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "349663a8018e46fb",
+              "equalIndicator/v1": "522cab71e1ebec5a6789fb9fc00052e0218bbba35b25b739e8281f3a40b75568"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"maxMsgLength\" is never used",
+              "markdown": "Function \"maxMsgLength\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 218,
+                    "startColumn": 13,
+                    "charOffset": 8063,
+                    "charLength": 12,
+                    "snippet": {
+                      "text": "maxMsgLength"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 216,
+                    "startColumn": 1,
+                    "charOffset": 7997,
+                    "charLength": 143,
+                    "snippet": {
+                      "text": "            Topic().apply(build).also { topic = it }\n\n        fun maxMsgLength(value: Int): Int =\n            value.also { maxMsgLength = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "68105fc19ab01619",
+              "equalIndicator/v1": "53e0ecc6af771ec8b49bad3c5049e29a25eb999c78aebc22c61f8a9a0267d3e6"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"method\" is never used",
+              "markdown": "Function \"method\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 97,
+                    "startColumn": 13,
+                    "charOffset": 4154,
+                    "charLength": 6,
+                    "snippet": {
+                      "text": "method"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 95,
+                    "startColumn": 1,
+                    "charOffset": 4098,
+                    "charLength": 127,
+                    "snippet": {
+                      "text": "        var bindingVersion: String? = null\n\n        fun method(value: String): String =\n            value.also { method = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "38517936090471ab",
+              "equalIndicator/v1": "5a449384e40e63a038775b29e2a8d2cd630095113f053d6cd13c7e629d9c158a"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"jms\" is never used",
+              "markdown": "Function \"jms\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 63,
+                    "startColumn": 16,
+                    "charOffset": 2747,
+                    "charLength": 3,
+                    "snippet": {
+                      "text": "jms"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 61,
+                    "startColumn": 1,
+                    "charOffset": 2671,
+                    "charLength": 198,
+                    "snippet": {
+                      "text": "        ChannelBinding.NATS.apply(build).also { nats = it }\n\n    inline fun jms(build: ChannelBinding.JMS.() -> Unit): ChannelBinding.JMS =\n        ChannelBinding.JMS.apply(build).also { jms = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "f09d35fa44687d95",
+              "equalIndicator/v1": "5d8dc0a633563b30db6889f87bcebec0cd0e42f005b74c500152103dc266f77b"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"ws\" is never used",
+              "markdown": "Function \"ws\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 39,
+                    "startColumn": 16,
+                    "charOffset": 1538,
+                    "charLength": 2,
+                    "snippet": {
+                      "text": "ws"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 37,
+                    "startColumn": 1,
+                    "charOffset": 1462,
+                    "charLength": 219,
+                    "snippet": {
+                      "text": "        ChannelBinding.HTTP.apply(build).also { http = it }\n\n    inline fun ws(build: ChannelBinding.WebSockets.() -> Unit): ChannelBinding.WebSockets =\n        ChannelBinding.WebSockets().apply(build).also { ws = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "9a6b329aeadad8e0",
+              "equalIndicator/v1": "6596a5b163cefc64dd49ef89033701ee81ca762ca50407329080626c36d1e256"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"mqtt5\" is never used",
+              "markdown": "Function \"mqtt5\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 57,
+                    "startColumn": 16,
+                    "charOffset": 2456,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "mqtt5"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 55,
+                    "startColumn": 1,
+                    "charOffset": 2380,
+                    "charLength": 208,
+                    "snippet": {
+                      "text": "        ChannelBinding.MQTT.apply(build).also { mqtt = it }\n\n    inline fun mqtt5(build: ChannelBinding.MQTT5.() -> Unit): ChannelBinding.MQTT5 =\n        ChannelBinding.MQTT5.apply(build).also { mqtt5 = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "d6581d7ddca62258",
+              "equalIndicator/v1": "6cf24247765031e2c8fb37871b3d8acef5ab1bec1fc43e9fd0e2270b3d907c44"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"ibmmq\" is never used",
+              "markdown": "Function \"ibmmq\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
                     "startLine": 84,
-                    "startColumn": 14,
-                    "charOffset": 3933,
-                    "charLength": 23,
+                    "startColumn": 16,
+                    "charOffset": 3768,
+                    "charLength": 5,
                     "snippet": {
-                      "text": "packageResourceProvider"
+                      "text": "ibmmq"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
                     "startLine": 82,
                     "startColumn": 1,
-                    "charOffset": 3909,
-                    "charLength": 162,
+                    "charOffset": 3686,
+                    "charLength": 217,
                     "snippet": {
-                      "text": "\n    @Bean\n    open fun packageResourceProvider(asyncApiProperties: AsyncApiProperties) =\n        ResourceProvider(path = asyncApiProperties.script.resourcePath)\n"
+                      "text": "        ChannelBinding.Mercure.apply(build).also { mercure = it }\n\n    inline fun ibmmq(build: ChannelBinding.IBMMQ.() -> Unit): ChannelBinding.IBMMQ =\n        ChannelBinding.IBMMQ().apply(build).also { ibmmq = it }\n}"
                     },
                     "sourceLanguage": "kotlin"
                   }
                 },
                 "logicalLocations": [
                   {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-web",
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
                     "kind": "module"
                   }
                 ]
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "b81b776131601673",
-              "equalIndicator/v1": "de632e3238b450e6c4e2c93d6eea05ee76999dc07f74086efaec1ecad440c3ba"
+              "equalIndicator/v2": "f2359e75edea6786",
+              "equalIndicator/v1": "70abb866338c1075e5ccab50ae041f05a89d7f42e37b88557ca3d4ee54703d43"
             },
             "properties": {
               "ideaSeverity": "WARNING",
               "qodanaSeverity": "High",
               "problemType": "REGULAR",
-              "hasFixes": true,
               "tags": [
                 "kotlin"
               ]
@@ -63073,54 +61572,680 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"asyncApiExtension\" is never used",
-              "markdown": "Function \"asyncApiExtension\" is never used"
+              "text": "Function \"isPartitioned\" is never used",
+              "markdown": "Function \"isPartitioned\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-examples/kotlin-asyncapi-spring-boot-example/src/main/kotlin/com/asyncapi/kotlinasyncapi/example/spring/AsyncApiConfiguration.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 11,
-                    "startColumn": 9,
-                    "charOffset": 306,
-                    "charLength": 17,
+                    "startLine": 232,
+                    "startColumn": 17,
+                    "charOffset": 8514,
+                    "charLength": 13,
                     "snippet": {
-                      "text": "asyncApiExtension"
+                      "text": "isPartitioned"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 9,
+                    "startLine": 230,
                     "startColumn": 1,
-                    "charOffset": 287,
-                    "charLength": 133,
+                    "charOffset": 8450,
+                    "charLength": 155,
                     "snippet": {
-                      "text": "\n    @Bean\n    fun asyncApiExtension() = AsyncApiExtension.builder {\n        defaultContentType(\"application/json\")\n        servers {"
+                      "text": "                value.also { objectName = it }\n\n            fun isPartitioned(value: Boolean): Boolean =\n                value.also { isPartitioned = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
                 },
                 "logicalLocations": [
                   {
-                    "fullyQualifiedName": "kotlin-asyncapi-spring-boot-example",
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
                     "kind": "module"
                   }
                 ]
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "6562b7b82a6de854",
-              "equalIndicator/v1": "eedab588ce6ba560c7afa0bcef90f5bd87977c5831ac28bb544268ba20dc2c61"
+              "equalIndicator/v2": "650efb606be5ad84",
+              "equalIndicator/v1": "7146bd3f44686497516383312722c533d7079cc6c302ebc442a130ea88dc7f6f"
             },
             "properties": {
               "ideaSeverity": "WARNING",
               "qodanaSeverity": "High",
               "problemType": "REGULAR",
-              "hasFixes": true,
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"objectName\" is never used",
+              "markdown": "Function \"objectName\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 248,
+                    "startColumn": 17,
+                    "charOffset": 9028,
+                    "charLength": 10,
+                    "snippet": {
+                      "text": "objectName"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 246,
+                    "startColumn": 1,
+                    "charOffset": 8968,
+                    "charLength": 143,
+                    "snippet": {
+                      "text": "                value.also { string = it }\n\n            fun objectName(value: String): String =\n                value.also { objectName = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "4a03b02520d0c886",
+              "equalIndicator/v1": "7becac42393368349bc6313d92b00f9c4bb3e98339340034df0e70686d2d2bf0"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"queue\" is never used",
+              "markdown": "Function \"queue\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 212,
+                    "startColumn": 20,
+                    "charOffset": 7844,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "queue"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 210,
+                    "startColumn": 1,
+                    "charOffset": 7776,
+                    "charLength": 161,
+                    "snippet": {
+                      "text": "            value.also { destinationType = it }\n\n        inline fun queue(build: Queue.() -> Unit): Queue =\n            Queue().apply(build).also { queue = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "63c78823b691135f",
+              "equalIndicator/v1": "7e69e9276e7f3a98057a3d37dfff83644c38a1480f523c47cd7bf517b8abb8d9"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"headersRef\" is never used",
+              "markdown": "Function \"headersRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 109,
+                    "startColumn": 20,
+                    "charOffset": 4609,
+                    "charLength": 10,
+                    "snippet": {
+                      "text": "headersRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 107,
+                    "startColumn": 1,
+                    "charOffset": 4533,
+                    "charLength": 188,
+                    "snippet": {
+                      "text": "            Schema().apply(build).also { headers = it }\n\n        inline fun headersRef(build: Reference.() -> Unit): Reference =\n            Reference().apply(build).also { headers = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "d1d8c111eebe749a",
+              "equalIndicator/v1": "7f313469b05c960619767954f7dcbae19753adde4dc34e67f0e9a659023278ba"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"queryRef\" is never used",
+              "markdown": "Function \"queryRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 103,
+                    "startColumn": 20,
+                    "charOffset": 4361,
+                    "charLength": 8,
+                    "snippet": {
+                      "text": "queryRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 101,
+                    "startColumn": 1,
+                    "charOffset": 4287,
+                    "charLength": 182,
+                    "snippet": {
+                      "text": "            Schema().apply(build).also { query = it }\n\n        inline fun queryRef(build: Reference.() -> Unit): Reference =\n            Reference().apply(build).also { query = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "19dc3f2acfd424b5",
+              "equalIndicator/v1": "7fb7c4b0b09569c182395d7c7c9ca383343825c1c8f7fbbbf159dd75e374944d"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"destinationType\" is never used",
+              "markdown": "Function \"destinationType\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 209,
+                    "startColumn": 13,
+                    "charOffset": 7735,
+                    "charLength": 15,
+                    "snippet": {
+                      "text": "destinationType"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 207,
+                    "startColumn": 1,
+                    "charOffset": 7679,
+                    "charLength": 145,
+                    "snippet": {
+                      "text": "        var bindingVersion: String? = null\n\n        fun destinationType(value: String): String =\n            value.also { destinationType = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "96050e7b819c41c9",
+              "equalIndicator/v1": "85dc66e8ed0b161a947ed7431534a6ab102ba42c9453948b7e50bc1697b436cf"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"destinationType\" is never used",
+              "markdown": "Function \"destinationType\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 124,
+                    "startColumn": 13,
+                    "charOffset": 5102,
+                    "charLength": 15,
+                    "snippet": {
+                      "text": "destinationType"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 122,
+                    "startColumn": 1,
+                    "charOffset": 5045,
+                    "charLength": 146,
+                    "snippet": {
+                      "text": "            value.also { destination = it }\n\n        fun destinationType(value: String): String =\n            value.also { destinationType = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "8a8c5fadddc5cbb4",
+              "equalIndicator/v1": "8d033a1091c697709cb2bf874407cc2a209e2baaa717a157bb96b07df7cb884b"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"lastMsgRetained\" is never used",
+              "markdown": "Function \"lastMsgRetained\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 254,
+                    "startColumn": 17,
+                    "charOffset": 9242,
+                    "charLength": 15,
+                    "snippet": {
+                      "text": "lastMsgRetained"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 252,
+                    "startColumn": 1,
+                    "charOffset": 9172,
+                    "charLength": 174,
+                    "snippet": {
+                      "text": "                value.also { durablePermitted = it }\n\n            fun lastMsgRetained(value: Boolean): Boolean =\n                value.also { lastMsgRetained = it }\n        }"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "58fac7a0e81ea61e",
+              "equalIndicator/v1": "8d761ee28d8aff53d81a85f29050aca663aff1ca6b213e7b69b518ad07758561"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"sns\" is never used",
+              "markdown": "Function \"sns\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 66,
+                    "startColumn": 16,
+                    "charOffset": 2885,
+                    "charLength": 3,
+                    "snippet": {
+                      "text": "sns"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 64,
+                    "startColumn": 1,
+                    "charOffset": 2811,
+                    "charLength": 196,
+                    "snippet": {
+                      "text": "        ChannelBinding.JMS.apply(build).also { jms = it }\n\n    inline fun sns(build: ChannelBinding.SNS.() -> Unit): ChannelBinding.SNS =\n        ChannelBinding.SNS.apply(build).also { sns = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "d158686466140f54",
+              "equalIndicator/v1": "91849d8ca4b6079eba850d853cdf024f4f26b71202797d2e80f13659445d9ec4"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"query\" is never used",
+              "markdown": "Function \"query\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 100,
+                    "startColumn": 20,
+                    "charOffset": 4245,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "query"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 98,
+                    "startColumn": 1,
+                    "charOffset": 4186,
+                    "charLength": 155,
+                    "snippet": {
+                      "text": "            value.also { method = it }\n\n        inline fun query(build: Schema.() -> Unit): Schema =\n            Schema().apply(build).also { query = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "63e578614f4a540a",
+              "equalIndicator/v1": "943f7a1ebedd7fc2025e7c88f4ff81e2afac7d8ae85789733ff51c9cc31c9260"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"sqs\" is never used",
+              "markdown": "Function \"sqs\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 72,
+                    "startColumn": 16,
+                    "charOffset": 3176,
+                    "charLength": 3,
+                    "snippet": {
+                      "text": "sqs"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 70,
+                    "startColumn": 1,
+                    "charOffset": 3096,
+                    "charLength": 202,
+                    "snippet": {
+                      "text": "        ChannelBinding.Solace.apply(build).also { solace = it }\n\n    inline fun sqs(build: ChannelBinding.SQS.() -> Unit): ChannelBinding.SQS =\n        ChannelBinding.SQS.apply(build).also { sqs = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "67a37fbb2c83c9a7",
+              "equalIndicator/v1": "c05cc6078a2128212ea64f0a5c663c90f73ba1ff9ee85da2ef73b39e5becd920"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"anypointmq\" is never used",
+              "markdown": "Function \"anypointmq\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 45,
+                    "startColumn": 16,
+                    "charOffset": 1845,
+                    "charLength": 10,
+                    "snippet": {
+                      "text": "anypointmq"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 43,
+                    "startColumn": 1,
+                    "charOffset": 1767,
+                    "charLength": 237,
+                    "snippet": {
+                      "text": "        ChannelBinding.Kafka.apply(build).also { kafka = it }\n\n    inline fun anypointmq(build: ChannelBinding.AnypointMQ.() -> Unit): ChannelBinding.AnypointMQ =\n        ChannelBinding.AnypointMQ().apply(build).also { anypointmq = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "1da94795d89e8c5c",
+              "equalIndicator/v1": "c526ebce89136a7fd29d0f0c5d69a107900021815dad6a3a7258b061c627f157"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
               "tags": [
                 "kotlin"
               ]
@@ -63138,13 +62263,13 @@
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 59,
+                    "startLine": 60,
                     "startColumn": 16,
-                    "charOffset": 2505,
+                    "charOffset": 2604,
                     "charLength": 4,
                     "snippet": {
                       "text": "nats"
@@ -63152,12 +62277,12 @@
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 57,
+                    "startLine": 58,
                     "startColumn": 1,
-                    "charOffset": 2428,
-                    "charLength": 201,
+                    "charOffset": 2526,
+                    "charLength": 205,
                     "snippet": {
-                      "text": "        ServerBinding.MQTT5.apply(build).also { mqtt5 = it }\n\n    inline fun nats(build: ServerBinding.NATS.() -> Unit): ServerBinding.NATS =\n        ServerBinding.NATS.apply(build).also { nats = it }\n"
+                      "text": "        ChannelBinding.MQTT5.apply(build).also { mqtt5 = it }\n\n    inline fun nats(build: ChannelBinding.NATS.() -> Unit): ChannelBinding.NATS =\n        ChannelBinding.NATS.apply(build).also { nats = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -63171,8 +62296,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "f3af5b8fdf1f9b96",
-              "equalIndicator/v1": "f405f0262d3bbb93f3323e3ef174943dc880c53e17da11c9f2320cfae7dbb850"
+              "equalIndicator/v2": "fdc15592dc4c9a50",
+              "equalIndicator/v1": "d8b0f68ad0b590a745d38d4fa01f5d4202727f0ebb579f46af4fa27035f103ce"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -63188,33 +62313,33 @@
             "kind": "fail",
             "level": "warning",
             "message": {
-              "text": "Function \"trait\" is never used",
-              "markdown": "Function \"trait\" is never used"
+              "text": "Function \"solace\" is never used",
+              "markdown": "Function \"solace\" is never used"
             },
             "locations": [
               {
                 "physicalLocation": {
                   "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/OperationTrait.kt",
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/ChannelBinding.kt",
                     "uriBaseId": "SRCROOT"
                   },
                   "region": {
-                    "startLine": 10,
+                    "startLine": 69,
                     "startColumn": 16,
-                    "charOffset": 368,
-                    "charLength": 5,
+                    "charOffset": 3023,
+                    "charLength": 6,
                     "snippet": {
-                      "text": "trait"
+                      "text": "solace"
                     },
                     "sourceLanguage": "kotlin"
                   },
                   "contextRegion": {
-                    "startLine": 8,
+                    "startLine": 67,
                     "startColumn": 1,
-                    "charOffset": 275,
-                    "charLength": 206,
+                    "charOffset": 2949,
+                    "charLength": 211,
                     "snippet": {
-                      "text": "@AsyncApiComponent\nclass ReferencableOperationTraitsList : ArrayList<Any>() {\n    inline fun trait(build: OperationTrait.() -> Unit): OperationTrait =\n        OperationTrait().apply(build).also { add(it) }\n"
+                      "text": "        ChannelBinding.SNS.apply(build).also { sns = it }\n\n    inline fun solace(build: ChannelBinding.Solace.() -> Unit): ChannelBinding.Solace =\n        ChannelBinding.Solace.apply(build).also { solace = it }\n"
                     },
                     "sourceLanguage": "kotlin"
                   }
@@ -63228,65 +62353,8 @@
               }
             ],
             "partialFingerprints": {
-              "equalIndicator/v2": "425d8b06f9f07da8",
-              "equalIndicator/v1": "f9e2a2b63feda1ad4987d7aa8df8ba32a91a43acecf32f2d6a808448ac3b8e87"
-            },
-            "properties": {
-              "ideaSeverity": "WARNING",
-              "qodanaSeverity": "High",
-              "problemType": "REGULAR",
-              "tags": [
-                "kotlin"
-              ]
-            }
-          },
-          {
-            "ruleId": "UnusedSymbol",
-            "kind": "fail",
-            "level": "warning",
-            "message": {
-              "text": "Function \"ccdtQueueManagerName\" is never used",
-              "markdown": "Function \"ccdtQueueManagerName\" is never used"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/server/ServerBinding.kt",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 154,
-                    "startColumn": 13,
-                    "charOffset": 5809,
-                    "charLength": 20,
-                    "snippet": {
-                      "text": "ccdtQueueManagerName"
-                    },
-                    "sourceLanguage": "kotlin"
-                  },
-                  "contextRegion": {
-                    "startLine": 152,
-                    "startColumn": 1,
-                    "charOffset": 5756,
-                    "charLength": 152,
-                    "snippet": {
-                      "text": "            value.also { groupId = it }\n\n        fun ccdtQueueManagerName(value: String): String =\n            value.also { ccdtQueueManagerName = it }\n"
-                    },
-                    "sourceLanguage": "kotlin"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "kotlin-asyncapi-core",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "b8a2781d305d20ff",
-              "equalIndicator/v1": "fab9e105b4af4978b685e32218c0365efec0550c3398c660f351bc442b1fa87c"
+              "equalIndicator/v2": "3407092ee82bc048",
+              "equalIndicator/v1": "fe58f1b050818d190276bd1a15fd8e04edd02ab07b88e7f88d3081bc821c7e5c"
             },
             "properties": {
               "ideaSeverity": "WARNING",
