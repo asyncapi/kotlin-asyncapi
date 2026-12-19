@@ -15,6 +15,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   qodana-scan:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # required to push the report to the gh-pages branch
+      checks: write # required to publish Qodana annotations
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
