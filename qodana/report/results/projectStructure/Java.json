@@ -1,7 +1,11 @@
 {
   "modules": [
     {
-      "name": "kotlin-asyncapi-script",
+      "name": "kotlin-asyncapi-spring-boot-example",
+      "languageLevel": 8
+    },
+    {
+      "name": "kotlin-asyncapi-annotation",
       "languageLevel": 8
     },
     {
@@ -13,15 +17,11 @@
       "languageLevel": 5
     },
     {
-      "name": "kotlin-asyncapi-spring-web",
-      "languageLevel": 8
+      "name": "kotlin-asyncapi-parent",
+      "languageLevel": 5
     },
     {
       "name": "kotlin-asyncapi-ktor",
-      "languageLevel": 8
-    },
-    {
-      "name": "kotlin-asyncapi-maven-plugin",
       "languageLevel": 8
     },
     {
@@ -29,19 +29,19 @@
       "languageLevel": 8
     },
     {
-      "name": "kotlin-asyncapi-spring-boot-example",
+      "name": "kotlin-asyncapi-script",
+      "languageLevel": 8
+    },
+    {
+      "name": "kotlin-asyncapi-maven-plugin",
+      "languageLevel": 8
+    },
+    {
+      "name": "kotlin-asyncapi-spring-web",
       "languageLevel": 8
     },
     {
       "name": "kotlin-asyncapi-core",
-      "languageLevel": 8
-    },
-    {
-      "name": "kotlin-asyncapi-parent",
-      "languageLevel": 5
-    },
-    {
-      "name": "kotlin-asyncapi-annotation",
       "languageLevel": 8
     }
   ]
