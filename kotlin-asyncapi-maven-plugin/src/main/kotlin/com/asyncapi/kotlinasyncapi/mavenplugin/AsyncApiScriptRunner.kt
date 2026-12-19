@@ -9,13 +9,13 @@ import kotlin.script.experimental.api.implicitReceivers
 import kotlin.script.experimental.host.toScriptSource
 import kotlin.script.experimental.jvmhost.BasicJvmScriptingHost
 
-internal interface AsyncApiScriptRunner {
+interface AsyncApiScriptRunner {
     fun run(script: File, receiver: AsyncApi = AsyncApi()): AsyncApi
 }
 
 @Singleton
 @Named
-internal class AsyncApiScriptHost : AsyncApiScriptRunner {
+class AsyncApiScriptHost : AsyncApiScriptRunner {
 
     private val jvmScriptingHost = BasicJvmScriptingHost()
 

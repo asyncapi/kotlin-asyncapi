@@ -15,7 +15,7 @@ import javax.inject.Inject
     defaultPhase = LifecyclePhase.GENERATE_RESOURCES,
     requiresProject = true
 )
-internal class AsyncApiPlugin @Inject constructor(
+class AsyncApiPlugin @Inject constructor(
     private val scriptRunner: AsyncApiScriptRunner,
     private val fileWriter: AsyncApiFileWriter
 ) : AbstractMojo() {

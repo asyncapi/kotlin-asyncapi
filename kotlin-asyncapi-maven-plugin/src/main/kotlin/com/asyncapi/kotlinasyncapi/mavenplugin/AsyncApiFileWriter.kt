@@ -7,13 +7,13 @@ import java.io.File
 import javax.inject.Named
 import javax.inject.Singleton
 
-internal interface AsyncApiFileWriter {
+interface AsyncApiFileWriter {
     fun write(asyncApi: AsyncApi, file: File)
 }
 
 @Singleton
 @Named
-internal class AsyncApiJsonWriter : AsyncApiFileWriter {
+class AsyncApiJsonWriter : AsyncApiFileWriter {
 
     private val objectMapper = ObjectMapper().setSerializationInclusion(JsonInclude.Include.NON_NULL)
 
