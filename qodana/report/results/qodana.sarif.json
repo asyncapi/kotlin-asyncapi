@@ -60492,7 +60492,7 @@
       },
       "invocations": [
         {
-          "startTimeUtc": "2026-12-22T09:41:34.274844915Z",
+          "startTimeUtc": "2026-12-29T21:11:12.57757177Z",
           "exitCode": 0,
           "executionSuccessful": true
         }
@@ -60501,7 +60501,7 @@
       "versionControlProvenance": [
         {
           "repositoryUri": "https://github.com/asyncapi/kotlin-asyncapi",
-          "revisionId": "34e85b9599c7ab69fd0ced4904f0b096a7dfb5e0",
+          "revisionId": "8e66154d10c545993ca42917ad6f07023be74ecc",
           "branch": "master",
           "properties": {
             "repoUrl": "https://github.com/asyncapi/kotlin-asyncapi",
@@ -60578,8 +60578,8 @@
         }
       ],
       "automationDetails": {
-        "id": "project/qodana/2026-12-22",
-        "guid": "a769c90b-f865-420d-aeb7-e1626adbcf0f",
+        "id": "project/qodana/2026-12-29",
+        "guid": "afd0154e-575d-4bac-9ea1-f584785001ef",
         "properties": {
           "jobUrl": "",
           "analysisKind": "regular"
@@ -60649,6 +60649,64 @@
               "ideaSeverity": "WARNING",
               "qodanaSeverity": "High",
               "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Class \"RoomsChannel\" is never used",
+              "markdown": "Class \"RoomsChannel\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-examples/kotlin-asyncapi-ktor-example/src/main/kotlin/com/asyncapi/kotlinasyncapi/example/ktor/RoomChannel.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 21,
+                    "startColumn": 7,
+                    "charOffset": 627,
+                    "charLength": 12,
+                    "snippet": {
+                      "text": "RoomsChannel"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 19,
+                    "startColumn": 1,
+                    "charOffset": 613,
+                    "charLength": 45,
+                    "snippet": {
+                      "text": "    ]\n)\nclass RoomsChannel {\n\n    @Subscribe("
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-ktor-example",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "1f50bd8ad4137940",
+              "equalIndicator/v1": "1d91be46c75a7ba63c16d3a8054a37dc40e167a48a5a7d7e0d2bdbc1370159b3"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "hasFixes": true,
               "tags": [
                 "kotlin"
               ]
@@ -60830,6 +60888,235 @@
             "kind": "fail",
             "level": "warning",
             "message": {
+              "text": "Function \"trait\" is never used",
+              "markdown": "Function \"trait\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/MessageTrait.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 12,
+                    "startColumn": 16,
+                    "charOffset": 469,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "trait"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 10,
+                    "startColumn": 1,
+                    "charOffset": 378,
+                    "charLength": 198,
+                    "snippet": {
+                      "text": "@AsyncApiComponent\nclass ReferencableMessageTraitsList : ArrayList<Any>() {\n    inline fun trait(build: MessageTrait.() -> Unit): MessageTrait =\n        MessageTrait().apply(build).also { add(it) }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "bc98e8ff55f1dc86",
+              "equalIndicator/v1": "4caa33c6c5b721b93e47fe9cfeb52a38ba8a0796d1b308bb2ba0a94e59a65c43"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"containsRef\" is never used",
+              "markdown": "Function \"containsRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 152,
+                    "startColumn": 16,
+                    "charOffset": 4812,
+                    "charLength": 11,
+                    "snippet": {
+                      "text": "containsRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 150,
+                    "startColumn": 1,
+                    "charOffset": 4743,
+                    "charLength": 179,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { contains = it }\n\n    inline fun containsRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { contains = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "523dee232b0329d8",
+              "equalIndicator/v1": "4dfb382c535ddaccfb4d7016e9c29818c797efd172989c1d0a21c839bd946034"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"headersRef\" is never used",
+              "markdown": "Function \"headersRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/MessageTrait.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 47,
+                    "startColumn": 16,
+                    "charOffset": 1688,
+                    "charLength": 10,
+                    "snippet": {
+                      "text": "headersRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 45,
+                    "startColumn": 1,
+                    "charOffset": 1620,
+                    "charLength": 176,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { headers = it }\n\n    inline fun headersRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { headers = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "fd8a319d23afda5b",
+              "equalIndicator/v1": "5319fdee2868e4fefd77a26e9b3bf470da0fba8031953597f82f746dba8e51e3"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"publish\" is never used",
+              "markdown": "Function \"publish\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-examples/kotlin-asyncapi-ktor-example/src/main/kotlin/com/asyncapi/kotlinasyncapi/example/ktor/RoomChannel.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 36,
+                    "startColumn": 9,
+                    "charOffset": 1024,
+                    "charLength": 7,
+                    "snippet": {
+                      "text": "publish"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 34,
+                    "startColumn": 1,
+                    "charOffset": 1000,
+                    "charLength": 69,
+                    "snippet": {
+                      "text": "        ]\n    )\n    fun publish(message: String): Nothing = TODO()\n}\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-ktor-example",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "5bdc1ecec86a6524",
+              "equalIndicator/v1": "562435ffa2e51331799ee7b8f003fc27becaaefb2ddb73d945afb8573e0cc5ac"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "hasFixes": true,
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
               "text": "Property \"redis\" is never used",
               "markdown": "Property \"redis\" is never used"
             },
@@ -60872,6 +61159,234 @@
             "partialFingerprints": {
               "equalIndicator/v2": "23201018d1e3e19b",
               "equalIndicator/v1": "562eaed9d4ac661a916661193dc093eabbeb8c44485c96a0ec27f851c2f6a612"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"propertyNamesRef\" is never used",
+              "markdown": "Function \"propertyNamesRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 179,
+                    "startColumn": 16,
+                    "charOffset": 6029,
+                    "charLength": 16,
+                    "snippet": {
+                      "text": "propertyNamesRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 177,
+                    "startColumn": 1,
+                    "charOffset": 5955,
+                    "charLength": 194,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { propertyNames = it }\n\n    inline fun propertyNamesRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { propertyNames = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "87366e69caba2491",
+              "equalIndicator/v1": "60a575edb37233f21e9c435a407edcdb5c3de744ab00e0232ffab349f2ea4324"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"bindingsRef\" is never used",
+              "markdown": "Function \"bindingsRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/MessageTrait.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 86,
+                    "startColumn": 16,
+                    "charOffset": 3079,
+                    "charLength": 11,
+                    "snippet": {
+                      "text": "bindingsRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 84,
+                    "startColumn": 1,
+                    "charOffset": 3001,
+                    "charLength": 188,
+                    "snippet": {
+                      "text": "        MessageBindings().apply(build).also { bindings = it }\n\n    inline fun bindingsRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { bindings = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "52a51e432b3345cd",
+              "equalIndicator/v1": "9268d8a25a012d4b375b1a9ca3cc8d04a446efb89fec4d77cdbb6ddba0b168de"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"thenRef\" is never used",
+              "markdown": "Function \"thenRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 191,
+                    "startColumn": 16,
+                    "charOffset": 6493,
+                    "charLength": 7,
+                    "snippet": {
+                      "text": "thenRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 189,
+                    "startColumn": 1,
+                    "charOffset": 6428,
+                    "charLength": 167,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { then = it }\n\n    inline fun thenRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { then = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "6deb5ec22fe5bb7e",
+              "equalIndicator/v1": "997f80d37595a15169145b8028950512accd812bf261fc9c828090dc913957fe"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"itemsRef\" is never used",
+              "markdown": "Function \"itemsRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 131,
+                    "startColumn": 16,
+                    "charOffset": 4074,
+                    "charLength": 8,
+                    "snippet": {
+                      "text": "itemsRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 129,
+                    "startColumn": 1,
+                    "charOffset": 4008,
+                    "charLength": 170,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { items = it }\n\n    inline fun itemsRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { items = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "81dbc015fd4c07cb",
+              "equalIndicator/v1": "9e49551b5f69f52dfb7287f2ee8a5a60ea45aa6f7b8365107efb6fa02bf5aa7f"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -60945,6 +61460,63 @@
             "kind": "fail",
             "level": "warning",
             "message": {
+              "text": "Function \"ifRef\" is never used",
+              "markdown": "Function \"ifRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 185,
+                    "startColumn": 16,
+                    "charOffset": 6271,
+                    "charLength": 5,
+                    "snippet": {
+                      "text": "ifRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 183,
+                    "startColumn": 1,
+                    "charOffset": 6206,
+                    "charLength": 165,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { `if` = it }\n\n    inline fun ifRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { `if` = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "4485bf16697aab76",
+              "equalIndicator/v1": "b7e6044a463f71ef1b031ed7ef83db22eedcfba3328a15f0cdfb1dbedcc55e16"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
               "text": "Property \"sqs\" is never used",
               "markdown": "Property \"sqs\" is never used"
             },
@@ -60987,6 +61559,177 @@
             "partialFingerprints": {
               "equalIndicator/v2": "85917c6d04dada56",
               "equalIndicator/v1": "ba1c5770d886424ec4979ce415fc8bfa57f6afa4c7dd0553563de3fb4893ce5e"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"schemaRef\" is never used",
+              "markdown": "Function \"schemaRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/Parameter.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 28,
+                    "startColumn": 16,
+                    "charOffset": 914,
+                    "charLength": 9,
+                    "snippet": {
+                      "text": "schemaRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 26,
+                    "startColumn": 1,
+                    "charOffset": 847,
+                    "charLength": 173,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { schema = it }\n\n    inline fun schemaRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { schema = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "d1ddb3b20860b82c",
+              "equalIndicator/v1": "c89ad462d8aef871d607526c16dbe2aa1ef5506c69d6c5e22a026a60d7918a75"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"correlationIdRef\" is never used",
+              "markdown": "Function \"correlationIdRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/channel/MessageTrait.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 53,
+                    "startColumn": 16,
+                    "charOffset": 1957,
+                    "charLength": 16,
+                    "snippet": {
+                      "text": "correlationIdRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 51,
+                    "startColumn": 1,
+                    "charOffset": 1876,
+                    "charLength": 201,
+                    "snippet": {
+                      "text": "        CorrelationID().apply(build).also { correlationId = it }\n\n    inline fun correlationIdRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { correlationId = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "cdf0434dd39a469f",
+              "equalIndicator/v1": "c901ea1977ee62133d9a34019641590638eea216bb65e8394834f07e8070da07"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"notRef\" is never used",
+              "markdown": "Function \"notRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 212,
+                    "startColumn": 16,
+                    "charOffset": 7422,
+                    "charLength": 6,
+                    "snippet": {
+                      "text": "notRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 210,
+                    "startColumn": 1,
+                    "charOffset": 7358,
+                    "charLength": 164,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { not = it }\n\n    inline fun notRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { not = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "19923e6954aaa566",
+              "equalIndicator/v1": "d1bcc8707edae21c310bf1791ddd75b2e4dd0ab6f7247412de03d22baf5ba1f0"
             },
             "properties": {
               "ideaSeverity": "WARNING",
@@ -61216,6 +61959,120 @@
             "partialFingerprints": {
               "equalIndicator/v2": "873273a228f2a43f",
               "equalIndicator/v1": "f63675fd90cd5399fb4aa93e2e284ec33a0cf611a8c5646d1afef195bcf3b45d"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"additionalItemsRef\" is never used",
+              "markdown": "Function \"additionalItemsRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 137,
+                    "startColumn": 16,
+                    "charOffset": 4322,
+                    "charLength": 18,
+                    "snippet": {
+                      "text": "additionalItemsRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 135,
+                    "startColumn": 1,
+                    "charOffset": 4246,
+                    "charLength": 200,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { additionalItems = it }\n\n    inline fun additionalItemsRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { additionalItems = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "2f06dd014de24351",
+              "equalIndicator/v1": "f78ac1c9891f5655b4ac43ffa48cb05d7f2719572821c63d304031aef3de40a3"
+            },
+            "properties": {
+              "ideaSeverity": "WARNING",
+              "qodanaSeverity": "High",
+              "problemType": "REGULAR",
+              "tags": [
+                "kotlin"
+              ]
+            }
+          },
+          {
+            "ruleId": "UnusedSymbol",
+            "kind": "fail",
+            "level": "warning",
+            "message": {
+              "text": "Function \"elseRef\" is never used",
+              "markdown": "Function \"elseRef\" is never used"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "kotlin-asyncapi-core/src/main/kotlin/com/asyncapi/kotlinasyncapi/model/Schema.kt",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 197,
+                    "startColumn": 16,
+                    "charOffset": 6721,
+                    "charLength": 7,
+                    "snippet": {
+                      "text": "elseRef"
+                    },
+                    "sourceLanguage": "kotlin"
+                  },
+                  "contextRegion": {
+                    "startLine": 195,
+                    "startColumn": 1,
+                    "charOffset": 6654,
+                    "charLength": 171,
+                    "snippet": {
+                      "text": "        Schema().apply(build).also { `else` = it }\n\n    inline fun elseRef(build: Reference.() -> Unit): Reference =\n        Reference().apply(build).also { `else` = it }\n"
+                    },
+                    "sourceLanguage": "kotlin"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "kotlin-asyncapi-core",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "749bf23e760d1940",
+              "equalIndicator/v1": "f909b1b460befcd8cce39da157003f519488ca5ebdfc56abfbb1438400df92ab"
             },
             "properties": {
               "ideaSeverity": "WARNING",
